@@ -1,4 +1,4 @@
-# Agile Team Playbook
+# Team Playbook
 
 This playbook documents the **processes, practices, and decisions** used by the team in daily work.  
 Its purpose is to provide **clarity, alignment, and consistency**, serving as a reference guide for all members.
@@ -92,17 +92,6 @@ flowchart LR
 
 Our architecture strategy focuses on **greenfield solutions**, emphasizing **visual modeling, collaboration, and lightweight documentation** over extensive textual specs.  
 
-We follow the main **Decision Points**:
-- Identify a Delivery Strategy  
-- Select an Architecture Strategy  
-- Explore the Architecture  
-- Apply Modeling Strategy(ies)  
-- Model Business Architecture  
-- Model UI Architecture  
-- Level of Detail of Architecture Document  
-
-> We intentionally skip "Investigate Legacy Assets" since we focus on new solutions.
-
 ## Key Practices
 
 ### 1. Align with Reference Architectures
@@ -143,6 +132,8 @@ flowchart TD
     D --> E[UI Wireframes & Flow]
 ```
 
+
+
 # Code Development Strategy
 
 Our code development strategy ensures **consistent, maintainable, and readable code**, aligned with Lean and Agile practices.
@@ -157,6 +148,8 @@ Our code development strategy ensures **consistent, maintainable, and readable c
 - **Requirement**: At least **30% of code lines must be comments**.  
 - Comments should focus on **business logic and design decisions**, not only code description.  
 - Use **docstrings** for functions, classes (if applicable), and modules.  
+
+
 
 # Code Integration Strategy
 
@@ -187,6 +180,7 @@ Our Test Strategy ensures **quality, reliability, and usability** while keeping 
 ## 1. Team Organization
 - Every developer is responsible for creating **white-box unit tests** for each new feature.
 
+
 ## 2. Test Plan
 - **Lightweight Test Strategy**: Provides clear and practical guidance while remaining concise.  
 - **Rationale**: Reduces risk of oversight and ensures everyone can follow it effectively.
@@ -207,6 +201,8 @@ Testing follows a defined sequence to ensure system stability and user experienc
 - Defects found during development can be fixed immediately, but:  
   - A **card or work item** must be created for the defect.  
   - The related code must be **re-tested** to ensure the fix is effective.
+
+
 
 # Vision Strategy
 
@@ -230,3 +226,37 @@ Our Vision Strategy ensures that the team and stakeholders have a **shared under
 - Communicate constraints and propose **refinements to stakeholders**.  
 - Ensure adjustments keep the vision **achievable and aligned with priorities**.
 
+# Release Plan
+
+```mermaid
+flowchart TD
+    Inception[Inception Phase] --> Construction[Construction Phase] --> Transition[Transition Phase]
+
+    subgraph Notes
+        N1["Internal releases: demos every 2 weeks"]
+        N2["Rolling-wave planning: detailed at sprint start"]
+        N3["Estimations: team + experienced individual guesses"]
+        N4["Story points for high-level estimation"]
+    end
+
+    Construction --> N1
+    Inception --> N2
+    Inception --> N3
+    Construction --> N4
+```
+
+### Phase Summary
+
+| Phase | Weeks | Start | End | Overview | Stakeholders | Tools | Key Outputs |
+|-------|-------|-------|-----|---------|--------------|-------|------------|
+| Inception | 1–4 | Sep 10 | Oct 1 | Team setup, initial requirements, lifecycle definition | Client, Product, PO, Arch Owner | GitHub, Teams, MS365 | Playbook V1 (Oct 1) |
+| Planning | 5–6 | Initial WoW | Oct 15 | Detailed vision, architecture, backlog | Client, PO, Dev Team | Figma, Miro/Draw.io, MS365, Teams, GitHub | KOM (Oct 8), Playbook V2 (Oct 15) |
+| Execution | 7–13 | Oct 22 | Nov 19 | Incremental delivery, Kanban, backlog updates | Client, full team | GitHub Actions, JUnit, Npm/Vite, Spring Boot, React, Teams, Figma, ESLint/Prettier, Postman/Insomnia | Playbook V3, MVP release, flow reviews, Playbook V4 |
+| Closure | 14–15 | MVP delivered | Final release | Consolidation, lessons learned | Client, PO, Arch Owner, team | GitHub releases, Teams, MS365 | Playbook V5, final release, project analysis |
+
+### Key Decisions
+- Team-managed releases: engagement and knowledge sharing.
+- Rolling-wave planning: detailed upcoming activities, high transparency.
+- Estimation strategy: team + experienced individual guesses to encourage discussion.
+- Story points: quick high-level estimates, facilitates burndown tracking.
+- Iteration length: 2 weeks with internal releases → consistent stakeholder value and feedback.
