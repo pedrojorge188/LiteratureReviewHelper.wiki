@@ -1,7 +1,5 @@
-# Agile Team Playbook
-
-This playbook documents the **processes, practices, and decisions** used by the team in daily work.  
-Its purpose is to provide **clarity, alignment, and consistency**, serving as a reference guide for all members.
+This playbook documents the processes, practices, and decisions used by the team in daily work.  
+Its purpose is to provide clarity, alignment, and consistency, serving as a reference guide for all members.
 
 This document includes:
 
