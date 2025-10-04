@@ -267,7 +267,7 @@ flowchart TD
 | Phase | Weeks | Start | End | Overview | Stakeholders | Tools | Key Outputs |
 |-------|-------|-------|-----|---------|--------------|-------|------------|
 | Inception | 1–4 | Sep 10 | Oct 1 | Team setup, initial requirements, lifecycle definition | Client, Product, PO, Arch Owner | GitHub, Teams, MS365 | Playbook V1 (Oct 1) |
-| Planning | 5–6 | Initial WoW | Oct 15 | Detailed vision, architecture, backlog | Client, PO, Dev Team | Figma, Miro/Draw.io, MS365, Teams, GitHub | KOM (Oct 8), Playbook V2 (Oct 15) |
+| Planning | 5–6 | Initial WoW | Oct 15 | Detailed vision, architecture, use cases| Client, PO, Dev Team | Figma, Miro/Draw.io, MS365, Teams, GitHub | KOM (Oct 8), Playbook V2 (Oct 15) |
 | Execution | 7–13 | Oct 22 | Nov 19 | Incremental delivery, Kanban, backlog updates | Client, full team | GitHub Actions, JUnit, Npm/Vite, Spring Boot, React, Teams, Figma, ESLint/Prettier, Postman/Insomnia | Playbook V3, MVP release, flow reviews, Playbook V4 |
 | Closure | 14–15 | MVP delivered | Final release | Consolidation, lessons learned | Client, PO, Arch Owner, team | GitHub releases, Teams, MS365 | Playbook V5, final release, project analysis |
 
