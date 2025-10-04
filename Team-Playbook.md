@@ -277,3 +277,41 @@ flowchart TD
 - Estimation strategy: team + experienced individual guesses to encourage discussion.
 - Story points: quick high-level estimates, facilitates burndown tracking.
 - Iteration length: 2 weeks with internal releases → consistent stakeholder value and feedback.
+
+# Meetings
+
+Our team follows a **Lean meeting structure**, keeping sessions short, purpose-driven, and focused on producing clear outcomes. Meetings serve as synchronization points to ensure alignment between students (team members) and stakeholders, considering our limited collective availability.  
+We aim for transparency, collaboration, and continuous improvement — all in line with our Lean Way of Working.
+
+---
+
+## Kickoff Meeting Strategy
+
+The **Kickoff Meeting** marks the start of the project lifecycle and represents our **Sprint 0** — where we align on goals, expectations, structure, and collaboration methods before development begins.  
+This meeting ensures that every participant — both team and client — understands the project vision, scope, and delivery roadmap.
+
+### Objectives
+- Align objectives and expectations with stakeholders.  
+- Define the project scope, roadmap, and responsibilities.  
+- Present team members, roles, and strengths.  
+- Establish collaboration channels and meeting cadence.  
+- Clarify next steps and ensure full alignment.  
+
+```mermaid
+flowchart TD
+    A[Kickoff Meeting Start] --> B[Introduction & Background]
+    B --> C[Define Objectives & Scope]
+    C --> D[Plan Roadmap & Resources]
+    D --> E[Assign Roles & Responsibilities]
+    E --> F[Define Collaboration]
+    F --> G[Review Next Steps]
+    G --> H[Q&A and Wrap-Up]
+    H --> I[Document Meeting Summary in Sharepoint]
+
+    %% Labels explaining key principles
+    A:::step -->|Sprint 0 Initialization| B
+    C:::step -->|Clear Goals| D
+    F:::step -->|Collaboration Agreements| G
+    I:::step -->|Transparency & Documentation| End[Project Kickoff Complete]
+
+```
