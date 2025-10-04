@@ -190,7 +190,7 @@ flowchart TD
 - **Format**: `<US-ID>: <short description>`  
 - **Example**: `US-123: add validation for user email format`
 
-#Test Strategy
+# Test Strategy
 
 Our Test Strategy ensures **quality, reliability, and usability** while keeping the approach **lightweight and practical** for a student team.
 
