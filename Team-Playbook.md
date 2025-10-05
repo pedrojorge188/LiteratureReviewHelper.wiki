@@ -44,6 +44,13 @@ Our team consists of students with **limited availability**, so our Way of Worki
 | **Architecture Owner** | Rafael Cardoso |
 | **Team Members** | Alberto Varandas<br>Jorge Martins<br>João Santos<br>José Cruz<br>Rodrigo Duarte<br>Francisco Simões<br>Pedro Jorge<br>Rafael Cardoso |
 
+## Proposed Technology Stack
+
+- **Frontend:** React (Javascript)
+- **Backend:** Spring Boot (Java)  
+- **Build & Deployment:** Maven, GitHub Actions (CI/CD)
+
+
 # Kanban Board
 
 The Kanban board is the central tool for visualizing and managing the flow of work.  
