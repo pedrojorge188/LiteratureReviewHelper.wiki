@@ -41,7 +41,7 @@ This is the cornerstone of our team strategy. In construction, where dependencie
 | Reduce Waste               | Decreases waiting time and the number of handoffs, eliminating delays.              |
 | Improve Productivity       | The team becomes more self-managed and capable of resolving issues locally without waiting for external intervention. |
 
-**Action:** Encourage cross-training and knowledge sharing so that specialists develop supporting skills in related areas.
+**Action:** Encourage knowledge sharing so that specialists develop supporting skills in related areas.
 
 # Roles & Responsibilities
 
