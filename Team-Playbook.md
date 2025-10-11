@@ -15,7 +15,7 @@ This document includes:
 Our team consists of students with **limited availability**, so our Way of Working (WoW) is designed to be **lightweight, flexible, and effective**, following **Lean principles**.  
 
 ## Team Rhythm
-- **Weekly Meeting**: The team meets at least **once per week** to synchronize, plan, and discuss priorities.  
+- **Weekly Meeting**: The team meets at least **once per week** depending on the availability of the team/project to synchronize, plan, and discuss priorities.  
 - **Asynchronous Work**: Outside the weekly meeting, team members work independently on their tasks, updating the **Kanban board** to keep everyone informed.  
 - **Task Updates**: Progress is made visible through the Kanban board, which tracks work items, bottlenecks, and completed tasks.  
 
@@ -27,7 +27,6 @@ Our team consists of students with **limited availability**, so our Way of Worki
 
 # Roles & Responsibilities
 
-
 ## Roles
 
 | Role              | Responsibilities |
@@ -35,14 +34,6 @@ Our team consists of students with **limited availability**, so our Way of Worki
 | **Product Owner** | - Works with stakeholders to identify and prioritize work<br>- Helps the team understand stakeholders’ needs<br>- Facilitates effective interaction between the team and stakeholders |
 | **Architecture Owner** | - Guides the team through architecture and design decisions |
 | **Team Members** | - Collaborate to produce the solution<br>- Possess one or more specialties (testing, programming, DevOps, etc.) |
-
-## Team by Role
-
-| Role              | Assignment |
-|------------------|------------|
-| **Product Owner** | Pedro Jorge |
-| **Architecture Owner** | Rafael Cardoso |
-| **Team Members** | Alberto Varandas<br>Jorge Martins<br>João Santos<br>José Cruz<br>Rodrigo Duarte<br>Francisco Simões<br>Pedro Jorge<br>Rafael Cardoso |
 
 ## Proposed Technology Stack
 
@@ -67,29 +58,26 @@ flowchart LR
 
     %% Rules as visible notes
     noteA["One card = One work item\nCard titles must match User Story"] --> A
-    noteB["Pull just-in-time\nRespect WIP limits"] --> B
+    noteB["Pull just-in-time\nRespect WIP limits (2 Cards Per Person / this can be tailored depending the tasks dependencies)"] --> B
     noteC["Peer review\nQuality checks\nAutomated pipeline validation"] --> C
     noteD["Only reviewers finalize Done\nBoard updated in real-time"] --> D
 ```
 
 # Documenting Scope
 
-Our scope management follows a **Lean/Agile workflow**, using Epics, User Stories, and continuous backlog refinement to ensure clarity and alignment.
+Our scope management follows a **Lean/Agile workflow**, User Stories, and continuous backlog refinement to ensure clarity and alignment.
 
 ```mermaid
 flowchart LR
-    A[Define Epics] --> B[Break into User Stories]
-    B --> C[Prioritize Backlog]
+    B[Define User Stories] --> C[Prioritize Backlog]
     C --> D[Ongoing Scope Management]
     
     subgraph Kanban Board
-        A_card[Epic Card] 
         B_card[User Story Card] 
         C_card[To Do / In Progress / In Review / Done] 
         D_card[Updated Cards Reflect Scope]
     end
     
-    A --> A_card
     B --> B_card
     C --> C_card
     D --> D_card
@@ -101,44 +89,20 @@ Our architecture strategy focuses on **greenfield solutions**, emphasizing **vis
 
 ## Key Practices
 
-### 1. Align with Reference Architectures
-- **Action**: Review existing reference architectures and use them if possible. Document deviations.  
-- **Visual Approach**: Diagram the reference architecture vs. our solution.  
-- **Rationale**: Frees the team to focus on other solution aspects and leverages known solutions.
-
-### 2. Explore with Spikes and Proofs of Concept
-- **Action**: Define uncertainties, create timeboxed spikes or PoCs, document findings.  
-- **Visual Approach**: Diagrams showing experiment setups, technologies explored, and outcomes.  
-- **Rationale**: Hands-on exploration reduces risk and accelerates construction phase.
-
-### 3. Model Collaboratively
+### 1. Model Collaboratively
 - **Action**: Informal team modeling sessions, stakeholder interviews, what-if discussions.  
 - **Visual Approach**: Architectural stack diagrams, component diagrams, system context diagrams.  
 - **Rationale**: Builds a shared understanding and robust architecture considering multiple scenarios.
 
-### 4. Model Business Processes
-- **Action**: Document workflows, model events and interactions, validate with stakeholders.  
-- **Visual Approach**: Business process diagrams, event models, sequence diagrams.  
-- **Rationale**: Ensures the team understands the problem and how data flows through the solution.
-
-### 5. Design the User Interface
+### 2. Design the User Interface
 - **Action**: Create **low-fidelity prototypes** and map UI flow with wireframes, validate with stakeholders.  
 - **Visual Approach**: Wireframe diagrams and UI flow diagrams.  
 - **Rationale**: Quick iteration, low overhead, early stakeholder feedback.
 
-### 6. Document at a High Level
-- **Action**: Compile diagrams and supporting documentation into a **single high-level architecture document**. Include **executable specifications** where possible.  
+### 3. Document at a High Level
+- **Action**: Compile diagrams and supporting documentation into a **single high-level architecture diagram**. 
 - **Visual Approach**: Use diagrams as primary documentation, keep textual notes minimal.  
 - **Rationale**: Lightweight documentation increases likelihood of updates, executable specs ensure architecture compliance.
-
-```mermaid
-flowchart TD
-    A[Business Processes] --> B[Event Models]
-    B --> C[Component Diagram]
-    C --> D[Architecture Stack]
-    D --> E[UI Wireframes & Flow]
-```
-
 
 
 # Code Development Strategy
@@ -190,7 +154,7 @@ flowchart TD
 ```
 
 ## 3. Branch Lifetime
-- **Requirement**: Feature branches must be **short-lived** (ideally less than one week) and deleted after being merged.  
+- **Requirement**: Feature branches must be **short-lived** (less than one week) and deleted after being merged.  
 
 ## 4. Commit Naming Convention
 - **Requirement**: Each commit must include the **User Story or task identifier**, followed by a short, clear description written in the imperative.  
@@ -204,7 +168,6 @@ Our Test Strategy ensures **quality, reliability, and usability** while keeping 
 ## 1. Team Organization
 - Every developer is responsible for creating **white-box unit tests** for each new feature.
 
-
 ## 2. Test Plan
 - **Lightweight Test Strategy**: Provides clear and practical guidance while remaining concise.  
 - **Rationale**: Reduces risk of oversight and ensures everyone can follow it effectively.
@@ -212,21 +175,11 @@ Our Test Strategy ensures **quality, reliability, and usability** while keeping 
 ### a. Testing Approach
 Testing follows a defined sequence to ensure system stability and user experience:  
 1. **API Testing**: Validate response correctness and error handling first to guarantee reliability.  
-2. **Compatibility Testing**: Verify system works across current versions of major browsers.  
-3. **Usability Testing**: Confirm critical workflows are efficient and user-friendly after technical stability.  
-4. **Testing Coverage**: Ensure **minimum 75% coverage** across the backend codebase.
-
-### b. Test Environments and Tools
-- **Backend**: JUnit 5 and Mockito. Tests run primarily on developer workstations.  
-- **Frontend**: Manual usability testing to validate user flows and interaction quality.
+2. **Usability Testing**: Confirm critical workflows are efficient and user-friendly after technical stability.  
 
 ## 3. Defect Reporting
 - Any detected defect must be **reported and recorded**.  
-- Defects found during development can be fixed immediately, but:  
-  - A **card or work item** must be created for the defect.  
-  - The related code must be **re-tested** to ensure the fix is effective.
-
-
+- Defects found during development can be fixed immediately.
 
 # Vision Strategy
 
@@ -236,10 +189,6 @@ Our Vision Strategy ensures that the team and stakeholders have a **shared under
 - Invite all key stakeholders and team members.  
 - Ask stakeholders to present the **main problem, goals, and expected outcomes**.  
 - Allow the team to ask **clarifying questions** to ensure full understanding.
-
-## 2. Document the Vision
-- Record the **problem statement, goals, and expectations** in a shared digital document.  
-- Ensure all team members have **access** for future reference.
 
 ## 3. Align Technical Work
 - Use the documented vision to guide **solution exploration and implementation**.  
@@ -281,8 +230,6 @@ flowchart TD
 ### Key Decisions
 - Team-managed releases: engagement and knowledge sharing.
 - Rolling-wave planning: detailed upcoming activities, high transparency.
-- Estimation strategy: team + experienced individual guesses to encourage discussion.
-- Story points: quick high-level estimates, facilitates burndown tracking.
 - Iteration length: 2 weeks with internal releases → consistent stakeholder value and feedback.
 
 # Meetings
@@ -320,4 +267,41 @@ flowchart TD
     F:::step -->|Collaboration Agreements| G
     I:::step -->|Transparency & Documentation| End[Project Kickoff Complete]
 
+```
+## Weekly Meeting
+
+The **Weekly Meeting** is used to ensure quick alignment on development progress, identifying blockers,
+and enabling knowledge sharing among team members.
+
+-   **Maximum duration:** **45 minutes**, to maintain focus, pace, and
+    respect for collective availability.
+-   **Frequency:** Weekly, at a fixed pre-agreed time.
+-   **Format:** Fast, outcome-oriented, not for long discussions (those
+    are spun off into specific follow-up sessions if needed).
+
+### Objectives
+
+-   Align weekly progress on development tasks.
+-   Identify blockers and support needs between members.
+-   Share relevant technical or process learnings (**knowledge
+    sharing**).
+-   Agree on improvements to the workflow.
+-   Reinforce transparency and delivery cadence.
+
+``` mermaid
+flowchart TD
+    A[Weekly Meeting Start] --> B[Quick Round - Progress Sync]
+    B --> C[Discuss Blockers & Dependencies]
+    C --> D[Identify Improvements / Process Adjustments]
+    D --> E[Knowledge Sharing Highlight]
+    E --> F[Confirm Priorities for Next Week]
+    F --> G[Capture Actions & Responsible Owners]
+    G --> H[Wrap-Up & Time Check]
+
+    %% Lean labels
+    A:::step -->|Max 45 min Timebox| B
+    B:::step -->|Each Member Shares Status| C
+    C:::step -->|Expose Constraints Early| D
+    E:::step -->|Continuous Learning| F
+    G:::step -->|Clarity on Next Steps| H[Weekly Sync Complete]
 ```
