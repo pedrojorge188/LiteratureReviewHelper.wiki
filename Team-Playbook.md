@@ -241,7 +241,8 @@ flowchart TD
 ### Key Decisions
 - Team-managed releases: engagement and knowledge sharing.
 - Rolling-wave planning: detailed upcoming activities, high transparency.
-- Iteration length: 2 weeks with internal releases → consistent stakeholder value and feedback.
+- Iteration length: 2 weeks each with internal release → consistent stakeholder value and feedback.
+- Single Release: Due to the project’s short, predefined timeline
 
 # Meetings
 
