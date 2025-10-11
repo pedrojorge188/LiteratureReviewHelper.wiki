@@ -197,6 +197,17 @@ Testing follows a defined sequence to ensure system stability and user experienc
 - Any detected defect must be **reported and recorded**.  
 - Defects found during development can be fixed immediately.
 
+# Risk Management
+
+Managing risks helps keep work flowing and value delivery smooth. Our approach focuses on identifying, assessing, and mitigating threats quickly.
+
+- **Choose Risk Strategy:** Align risk actions with project value.  
+- **Identify Risks:** Team discusses and lists potential issues.  
+- **Classify and Score Risks:** Evaluate severity to prioritize attention.  
+- **Address a Threat:** Apply simple mitigation actions and track on the Kanban board.  
+
+**Goal:** Reduce delays, keep work moving, and share ownership of risks.
+
 # Vision Strategy
 
 Our Vision Strategy ensures that the team and stakeholders have a **shared understanding of the problem, goals, and expected outcomes**, guiding technical work throughout the project.
