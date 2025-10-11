@@ -35,13 +35,6 @@ Our team consists of students with **limited availability**, so our Way of Worki
 | **Architecture Owner** | - Guides the team through architecture and design decisions |
 | **Team Members** | - Collaborate to produce the solution<br>- Possess one or more specialties (testing, programming, DevOps, etc.) |
 
-## Proposed Technology Stack
-
-- **Frontend:** React (Javascript)
-- **Backend:** Spring Boot (Java)  
-- **Build & Deployment:** Maven, GitHub Actions (CI/CD)
-
-
 # Kanban Board
 
 The Kanban board is the central tool for visualizing and managing the flow of work.  
