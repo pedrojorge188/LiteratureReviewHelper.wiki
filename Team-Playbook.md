@@ -23,7 +23,7 @@ Our team consists of students with **limited availability**, so our Way of Worki
 - **Lean Flow**: Work is pulled from the backlog and progressed incrementally, avoiding overloading team members.  
 - **Flexibility**: Task allocation and deadlines are adapted to the availability of each member.  
 - **Transparency**: Everyone can see what others are working on, enabling collaboration and avoiding duplicated effort.  
-- **Continuous Improvement**: Even with a limited schedule, the team reflects regularly on what works and what can be improved.  
+- **Focus on Finishing**: Even with a limited schedule, the team always focus on finishing tasks that are in progress under the same user story.  
 
 ## Team Optimization
 
