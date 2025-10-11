@@ -20,7 +20,8 @@ Our team consists of students with **limited availability**, so our Way of Worki
 - **Task Updates**: Progress is made visible through the Kanban board, which tracks work items, bottlenecks, and completed tasks.  
 
 ## Team Spirit & Principles
-- **Lean Flow**: Work is pulled from the backlog and progressed incrementally, avoiding overloading team members.  
+- **Lean Flow**: Work is pulled from the backlog and progressed incrementally, avoiding overloading team members.
+- **Avoid Overproduction:** Do not add assumed work to the backlog - only agreed upon with customer work or work that actively contributes to unlocking discussions with the customer should be added.
 - **Flexibility**: Task allocation and deadlines are adapted to the availability of each member.  
 - **Transparency**: Everyone can see what others are working on, enabling collaboration and avoiding duplicated effort.  
 - **Focus on Finishing**: Even with a limited schedule, the team always focus on finishing tasks that are in progress under the same user story.  
@@ -73,6 +74,10 @@ flowchart LR
     noteC["Peer review\nQuality checks\nAutomated pipeline validation"] --> C
     noteD["Only reviewers finalize Done\nBoard updated in real-time"] --> D
 ```
+**For reviewers marking tasks as completed**, please ensure the following quality checklist:
+- Task implementation is in accordance with the Definition of Done
+- Static analysis checks are successful
+- Tests are passing
 
 # Documenting Scope
 
