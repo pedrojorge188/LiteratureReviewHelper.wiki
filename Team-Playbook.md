@@ -129,8 +129,8 @@ We use the Microsoft 365 Share (SharePoint/OneDrive) for assets requiring collab
 
 ## Flow Golden Rule (Definition of Done - DoD)
 This policy links the technical rigor of Version Control to the Kanban work process.
--**Rule**: Any task that moves to the 'Review' or 'Done' columns must have the corresponding technical asset committed and pushed to the Git repository.
--**Justification (DoD)**:Ensures that progress on the board reflects a stable and traceable delivery in our official repository, protecting our workflow.
+- **Rule**: Any task that moves to the 'Review' or 'Done' columns must have the corresponding technical asset committed and pushed to the Git repository.
+- **Justification (DoD)**: Ensures that progress on the board reflects a stable and traceable delivery in our official repository, protecting our workflow.
 
 # Architecture Strategy
 
