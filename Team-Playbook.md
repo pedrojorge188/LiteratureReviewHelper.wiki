@@ -100,10 +100,9 @@ flowchart LR
 ```
 
 # Manage Assets
-## Asset Management Strategy: Hybrid Approach
 Our asset management is a hybrid approach, balancing technical rigor (Version Control) with rapid collaboration (Shared Folders) to optimize the value flow (Lean) and ensure explicit policies (Kanban). The goal is to optimize the value flow, ensuring traceability and quick feedback.
 
-##Asset Domains
+## Asset Domains
 - **Technical Truth (Version Control)**: Focus on code, operational documentation, and traceability.
 - **Collaboration (Shared Folders)**: Focus on simple access, client documents, and deliverables.
 
