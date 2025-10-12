@@ -79,6 +79,33 @@ flowchart LR
 - Static analysis checks are successful
 - Tests are passing
 
+# Intake Work
+
+## Consider and accept new work
+Our team follows a Lean, continuous intake approach to manage new work efficiently while respecting team capacity and flow: Work flows into the team as it arrives. The team examines incoming tasks, evaluates priority, and pulls them into the Kanban board as capacity allows.
+Incoming work is evaluated to determine whether it is ready to be worked on. The team ensures that work items meet the Definition of Ready (DoR) before being pulled into the Kanban workflow.
+
+## Work priorization
+To ensure the team delivers value efficiently, work items are prioritized based on desired outcomes and functional improvements, with a clear process for team and product owner involvement.
+
+### What to Prioritize
+Desired Outcome: High-level goal or strategy that a stakeholder wants to achieve. Usually broken down into smaller, tactical steps.
+
+Functional Improvement: A new requirement, often captured as a user story, epic, feature, change request, or value increment (VI).
+
+### Who Prioritizes
+The Team: Work items are first prioritized collectively by the team, typically led by the Product Owner, Team Lead, or Architecture Owner.
+
+Product Owner: If the team cannot reach consensus, the Product Owner takes the final decision, ensuring alignment with stakeholder priorities.
+
+### How to Prioritize
+MoSCoW Method: Each work item is rated as:
+   Must: Critical; must be done in the current cycle.
+   Should: Important; should be done but can be deferred if needed.
+   Could: Nice-to-have; optional for the current cycle.
+   Won’t: Not in scope for now; will not be done.
+
+
 # Metrics
 At this stage, the only metric the team has chosen to implement was the biweekly meetings. Since the team follows Lean Kanban workflow, it prioritizes continuous flow and qualitative feedback over numerical tracking.
 Given the team's small size, performance and any other metric wise statistic is monitored through transparency, collaboration, reflection and deliverables rather than structured measurement.
