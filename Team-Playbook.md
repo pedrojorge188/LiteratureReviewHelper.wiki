@@ -99,6 +99,26 @@ flowchart LR
     D --> D_card
 ```
 
+# Manage Assets
+## Asset Management Strategy: Hybrid Approach
+Our asset management is a hybrid approach, balancing technical rigor (Version Control) with rapid collaboration (Shared Folders) to optimize the value flow (Lean) and ensure explicit policies (Kanban). The goal is to optimize the value flow, ensuring traceability and quick feedback.
+
+##Asset Domains
+- **Technical Truth (Version Control)**: Focus on code, operational documentation, and traceability.
+- **Collaboration (Shared Folders)**: Focus on simple access, client documents, and deliverables.
+
+
+## Version Control (Git)
+Git is the official repository and the Single Source of Technical Truth for the project.
+
+- **Purpose**: Traceability, version control, and quality assurance.
+- **Managed Assets**:
+- ***Source Code / Project Models (Ensures the exact version of the Value Increment).***
+
+
+
+## Shared Folders
+
 # Architecture Strategy
 
 Our architecture strategy focuses on **greenfield solutions**, emphasizing **visual modeling, collaboration, and lightweight documentation** over extensive textual specs.  
