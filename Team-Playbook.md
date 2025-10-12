@@ -80,19 +80,21 @@ flowchart LR
 - Tests are passing
 
 # Intake Work
+Our team follows a Lean, continuous intake approach to manage new work efficiently while respecting team capacity and flow. Work flows into the team as it arrives. The team examines incoming tasks, evaluates priority, and pulls them into the Kanban board as capacity allows.
 
 ## Consider and accept new work
-Our team follows a Lean, continuous intake approach to manage new work efficiently while respecting team capacity and flow: Work flows into the team as it arrives. The team examines incoming tasks, evaluates priority, and pulls them into the Kanban board as capacity allows.
-Incoming work is evaluated to determine whether it is ready to be worked on. The team ensures that work items meet the Definition of Ready (DoR) before being pulled into the Kanban workflow.
+Incoming work is evaluated to determine whether it is ready to be worked on. The team ensures that work items meet the Definition of Ready (DoR) before being pulled into the Kanban workflow. This avoids bottlenecks caused by unclear or incomplete tasks and ensures that every card on the board is actionable.
 
 ## Work priorization
 To ensure the team delivers value efficiently, work items are prioritized based on desired outcomes and functional improvements, with a clear process for team and product owner involvement.
 
 ### What to Prioritize
+The team takes into account several key considerations when prioritizing items that help balance value, effort, and risk. These considerations align with the type or class of work item and guide the team or Product Owner in making informed decisions.
 - Desired Outcome: High-level goal or strategy that a stakeholder wants to achieve. Usually broken down into smaller, tactical steps.
 - Functional Improvement: A new requirement, often captured as a user story, epic, feature, change request, or value increment (VI).
 
 ### Who Prioritizes
+Work items are prioritized by the team first, allowing all members to consider technical feasibility, dependencies, effort, and potential value.
 - The Team: Work items are first prioritized collectively by the team, typically led by the Product Owner, Team Lead, or Architecture Owner.
 - Product Owner: If the team cannot reach consensus, the Product Owner takes the final decision, ensuring alignment with stakeholder priorities.
 
