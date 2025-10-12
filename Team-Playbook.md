@@ -89,19 +89,19 @@ Incoming work is evaluated to determine whether it is ready to be worked on. The
 To ensure the team delivers value efficiently, work items are prioritized based on desired outcomes and functional improvements, with a clear process for team and product owner involvement.
 
 ### What to Prioritize
-- **Desired Outcome: High-level goal or strategy that a stakeholder wants to achieve. Usually broken down into smaller, tactical steps.
-- **Functional Improvement: A new requirement, often captured as a user story, epic, feature, change request, or value increment (VI).
+- Desired Outcome: High-level goal or strategy that a stakeholder wants to achieve. Usually broken down into smaller, tactical steps.
+- Functional Improvement: A new requirement, often captured as a user story, epic, feature, change request, or value increment (VI).
 
 ### Who Prioritizes
-- **The Team: Work items are first prioritized collectively by the team, typically led by the Product Owner, Team Lead, or Architecture Owner.
-- **Product Owner: If the team cannot reach consensus, the Product Owner takes the final decision, ensuring alignment with stakeholder priorities.
+- The Team: Work items are first prioritized collectively by the team, typically led by the Product Owner, Team Lead, or Architecture Owner.
+- Product Owner: If the team cannot reach consensus, the Product Owner takes the final decision, ensuring alignment with stakeholder priorities.
 
 ### How to Prioritize
 MoSCoW Method: Each work item is rated as:
-- **Must: Critical; must be done in the current cycle.
-- **Should: Important; should be done but can be deferred if needed.
-- **Could: Nice-to-have; optional for the current cycle.
-- **Won’t: Not in scope for now; will not be done.
+- Must: Critical; must be done in the current cycle.
+- Should: Important; should be done but can be deferred if needed.
+- Could: Nice-to-have; optional for the current cycle.
+- Won’t: Not in scope for now; will not be done.
 
 
 # Metrics
