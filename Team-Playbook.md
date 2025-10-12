@@ -113,11 +113,25 @@ Git is the official repository and the Single Source of Technical Truth for the 
 
 - **Purpose**: Traceability, version control, and quality assurance.
 - **Managed Assets**:
-- ***Source Code / Project Models (Ensures the exact version of the Value Increment).***
+  1. Source Code / Project Models (Ensures the exact version of the Value Increment).
+  2. Operational Documentation (Wiki/Playbook) (Team working rules are versioned).
+  3. Kanban Board (The management of items and their history are linked to Git).
+- **Discipline Requirement**: Consistent use of Git is mandatory for the team, which is essential to prevent bottlenecks.
 
+## Shared Folders (Microsoft 365 Share)
+We use the Microsoft 365 Share (SharePoint/OneDrive) for assets requiring collaboration and immediate visibility.
 
+- **Purpose**: Simple access and simultaneous collaboration with the team and non-technical stakeholders.
 
-## Shared Folders
+- **Managed Assets**:
+  1. Client Documentation.
+  2. Prototypes, Wireframes, and Final Deliverables.
+-**Risk Mitigation**: We rely on the versioning functionalities of M365 to restore documents.
+
+## Flow Golden Rule (Definition of Done - DoD)
+This policy links the technical rigor of Version Control to the Kanban work process.
+-**Rule**: Any task that moves to the 'Review' or 'Done' columns must have the corresponding technical asset committed and pushed to the Git repository.
+-**Justification (DoD)**:Ensures that progress on the board reflects a stable and traceable delivery in our official repository, protecting our workflow.
 
 # Architecture Strategy
 
