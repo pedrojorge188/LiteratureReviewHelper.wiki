@@ -79,6 +79,10 @@ flowchart LR
 - Static analysis checks are successful
 - Tests are passing
 
+# Metrics
+At this stage, the only metric the team has chosen to implement was the biweekly meetings. Since the team follows Lean Kanban workflow, it prioritizes continuous flow and qualitative feedback over numerical tracking.
+Given the team's small size, performance and any other metric wise statistic is monitored through transparency, collaboration, reflection and deliverables rather than structured measurement.
+
 # Documenting Scope
 
 Our scope management follows a **Lean/Agile workflow**, User Stories, and continuous backlog refinement to ensure clarity and alignment.
