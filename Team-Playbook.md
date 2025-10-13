@@ -79,6 +79,11 @@ flowchart LR
 - Static analysis checks are successful
 - Tests are passing
 
+## Flow Golden Rule (Definition of Done - DoD)
+This policy links the technical rigor of Version Control to the Kanban work process.
+- **Rule**: Any task that moves to the 'Review' or 'Done' columns must have the corresponding technical asset committed and pushed to the Git repository.
+- **Justification (DoD)**: Ensures that progress on the board reflects a stable and traceable delivery in our official repository, protecting our workflow.
+
 # Intake Work
 Our team follows a Lean, continuous intake approach to manage new work efficiently while respecting team capacity and flow. Work flows into the team as it arrives. The team examines incoming tasks, evaluates priority, and pulls them into the Kanban board as capacity allows.
 
@@ -157,11 +162,6 @@ We use the Microsoft 365 Share (SharePoint/OneDrive) for assets requiring collab
   1. Client Documentation.
   2. Prototypes, Wireframes, and Final Deliverables.
 - **Risk Mitigation**: We rely on the versioning functionalities of M365 to restore documents.
-
-## Flow Golden Rule (Definition of Done - DoD)
-This policy links the technical rigor of Version Control to the Kanban work process.
-- **Rule**: Any task that moves to the 'Review' or 'Done' columns must have the corresponding technical asset committed and pushed to the Git repository.
-- **Justification (DoD)**: Ensures that progress on the board reflects a stable and traceable delivery in our official repository, protecting our workflow.
 
 # Architecture Strategy
 
