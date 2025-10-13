@@ -419,3 +419,19 @@ flowchart TD
     E:::step -->|Continuous Learning| F
     G:::step -->|Clarity on Next Steps| H[Weekly Sync Complete]
 ```
+
+## Milestone Review
+In the **Milestone Review** the team synchronizes with as many stakeholders as possible, making a demonstration of the current state of the solution and gathering feedback directly from the most relevant stakeholders. In the end, stakeholders are asked to make a go-forward decision.
+
+- **Typical duration:** 1 hour
+- **Frequency:** Every two weeks, at agreed upon time with stakeholders
+- **Format:** Demonstration, followed by open discussion
+
+### Objectives
+
+- Demo the current state of the solution
+- Gather feedback directly from stakeholders, enabling early course correction if necessary
+- Get a go-forward decision:
+  - continue as before
+  - release internally
+  - release to production
