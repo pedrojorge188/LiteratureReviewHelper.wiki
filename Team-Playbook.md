@@ -156,7 +156,7 @@ We use the Microsoft 365 Share (SharePoint/OneDrive) for assets requiring collab
 - **Managed Assets**:
   1. Client Documentation.
   2. Prototypes, Wireframes, and Final Deliverables.
--**Risk Mitigation**: We rely on the versioning functionalities of M365 to restore documents.
+- **Risk Mitigation**: We rely on the versioning functionalities of M365 to restore documents.
 
 ## Flow Golden Rule (Definition of Done - DoD)
 This policy links the technical rigor of Version Control to the Kanban work process.
