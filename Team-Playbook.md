@@ -435,3 +435,12 @@ In the **Milestone Review** the team synchronizes with as many stakeholders as p
   - continue as before
   - release internally
   - release to production
+
+```mermaid
+flowchart TD
+    A[Milestone Review Start] --> B[All-hands Demo]
+    B --> C[Open Discussion]
+    C --> |Go-forward decision| E[Milestone Review Complete]
+
+C:::step -->|Stakeholder feedback| E
+```
