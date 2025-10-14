@@ -100,6 +100,9 @@ This policy links the technical rigor of Version Control to the Kanban work proc
 # Intake Work
 Our team follows a Lean, continuous intake approach to manage new work efficiently while respecting team capacity and flow. Work flows into the team as it arrives. The team examines incoming tasks, evaluates priority, and pulls them into the Kanban board as capacity allows.
 
+## Consider and accept new work 
+Incoming work is evaluated to determine whether it is ready to be worked on. The team ensures that work items meet the Definition of Ready (DoR) before being pulled into the Kanban workflow. This avoids bottlenecks caused by unclear or incomplete tasks and ensures that every card on the board is actionable.
+
 ## Work priorization
 To ensure the team delivers value efficiently, work items are prioritized based on desired outcomes and functional improvements, with a clear process for team and product owner involvement.
 
