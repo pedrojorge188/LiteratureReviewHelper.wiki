@@ -113,7 +113,7 @@ The team takes into account several key considerations when prioritizing items t
 
 ### Who Prioritizes
 Work items are prioritized by the team first, allowing all members to consider technical feasibility, dependencies, effort, and potential value.
-- The Team: Work items are first prioritized collectively by the team, typically led by the Product Owner, Team Lead, or Architecture Owner.
+- The Team: Work items are first prioritized collectively by the team, typically led by the Product Owner.
 - Product Owner: If the team cannot reach consensus, the Product Owner takes the final decision, ensuring alignment with stakeholder priorities.
 
 ### How to Prioritize
