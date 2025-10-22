@@ -1,0 +1,3 @@
+# Metrics
+At this stage, the only metric the team has chosen to implement was the biweekly meetings. Since the team follows Lean Kanban workflow, it prioritizes continuous flow and qualitative feedback over numerical tracking.
+Given the team's small size, performance and any other metric wise statistic is monitored through transparency, collaboration, reflection and deliverables rather than structured measurement.
