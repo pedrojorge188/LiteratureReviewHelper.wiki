@@ -1,5 +1,3 @@
-# Inception Plays
-
 ## Establish the Team Rythm
 Set a predictable cadence of collaboration through regular meetings and asynchronous updates, ensuring alignment and momentum.
 
