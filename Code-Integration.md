@@ -28,3 +28,11 @@ flowchart TD
     CHANGELOG -- Yes --> MERGE
     CHANGELOG -- No --> PR[Blocked]
 ```
+
+## 3. Branch Lifetime
+- **Requirement**: Feature branches must be **short-lived** (less than one week) and deleted after being merged.  
+
+## 4. Commit Naming Convention
+- **Requirement**: Each commit must include the **User Story or task identifier**, followed by a short, clear description written in the imperative.  
+- **Format**: `<US-ID>: <short description>`  
+- **Example**: `US-123: add validation for user email format`
