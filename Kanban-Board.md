@@ -103,6 +103,9 @@ Only items meeting the DoR criteria can move from **To Do → Ready**.
 
 ---
 
+## DA reference:**
+> Construction -> Address Changing Stakeholder needs -> Explore Stakeholder Needs, The team uses a Definition of Ready (DoR) to ensure stakeholder needs are clearly understood, feasible, and aligned with value before work begins — providing a simple quality gate that promotes collaboration, clarity, and readiness for execution.
+
 ## Definition of Done (DoD)
 
 The **Definition of Done** guarantees that every completed task represents **a fully integrated, tested, and shippable increment** of value.
@@ -125,6 +128,9 @@ The **Definition of Done** guarantees that every completed task represents **a f
    - Linked commits and pull requests are referenced in the card.
 
 ---
+
+**DA reference:**
+> Construction -> Accelerate Value Delivery -> Verify Quality of Work, The team uses a Definition of Done (DoD) to ensure every deliverable meets agreed quality, testing, and documentation standards — providing a clear service-level agreement that builds stakeholder trust and verifies work is truly complete and ready for release.
 
 ## State Transitions
 
