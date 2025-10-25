@@ -153,3 +153,7 @@ The **Definition of Done** guarantees that every completed task represents **a f
 ---
 
 *This workflow promotes flow efficiency, shared accountability, and continuous improvement through visibility and discipline in execution.*
+
+
+**DA reference:**
+> Inception -> Explore Scope -> Choose a Backlog Management Strategy, The team chose to use a Kanban board to manage work from proposal to delivery. This aligns with DA principles by visualizing progress, enforcing DoR/DoD standards, limiting WIP for smooth flow, and ensuring clear ownership. The approach supports value delivery, transparency, and continuous improvement while keeping the workflow lightweight and disciplined.
