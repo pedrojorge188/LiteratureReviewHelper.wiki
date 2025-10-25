@@ -11,14 +11,20 @@ Incoming work is evaluated to determine whether it is ready to be worked on. The
 To ensure the team delivers value efficiently, work items are prioritized based on desired outcomes and functional improvements, with a clear process for team and product owner involvement.
 
 ### What to Prioritize
-The team takes into account several key considerations when prioritizing items that help balance value, effort, and risk. These considerations align with the type or class of work item and guide the team or Product Owner in making informed decisions.
+The team takes into account several key considerations when prioritizing items that help balance value and risk. These considerations align with the type or class of work item and guide the team or Product Owner in making informed decisions.
 - Desired Outcome: High-level goal or strategy that a stakeholder wants to achieve. Usually broken down into smaller, tactical steps.
 - Functional Improvement: A new requirement, often captured as a user story, epic, feature, change request, or value increment (VI).
+
+**DA reference:**
+> On going -> Intake work -> Priorize work (what), This approach emphasizes making prioritization decisions based on value delivery, risk reduction, and stakeholder needs. By considering both desired outcomes and functional improvements, the team ensures that each work item contributes meaningfully to business objectives while maintaining a healthy balance between innovation, maintenance, and risk management.
 
 ### Who Prioritizes
 Work items are prioritized by the team first, allowing all members to consider technical feasibility, dependencies, effort, and potential value.
 - The Team: Work items are first prioritized collectively by the team, typically led by the Product Owner.
 - Product Owner: If the team cannot reach consensus, the Product Owner takes the final decision, ensuring alignment with stakeholder priorities.
+
+**DA reference:**
+> On going -> Intake work -> Prioritize Strategic Items (What) & Prioritize Small Work items (Who), The team collectively prioritizes work, balancing value with technical feasibility and dependencies. If consensus isn’t reached, the Product Owner makes the final decision to stay aligned with stakeholder priorities. This approach fosters shared ownership and transparency while keeping decisions consistent with business goals.
 
 ### How to Prioritize
 MoSCoW Method: Each work item is rated as:
@@ -26,6 +32,10 @@ MoSCoW Method: Each work item is rated as:
 - Should: Important; should be done but can be deferred if needed.
 - Could: Nice-to-have; optional for the current cycle.
 - Won’t: Not in scope for now; will not be done.
+
+**DA reference:**
+> On going -> Intake work -> Priorize Work (how), The team uses the MoSCoW method for its simplicity, collaboration, and fit with our Lean, Kanban-based workflow. This approach helps the team and Product Owner quickly classify work as Must, Should, Could, or Won’t without complex analysis—ideal for our academic context.
+MoSCoW enables transparent, efficient prioritization that balances value, effort, and feasibility while maintaining flow and minimizing bureaucracy.
 
 ### Post-Completion Review Before Merge
 
