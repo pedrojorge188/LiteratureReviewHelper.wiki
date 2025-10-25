@@ -4,16 +4,20 @@ Our scope management follows a **Lean/Agile workflow**, User Stories, and contin
 
 ```mermaid
 flowchart LR
-    B[Define User Stories] --> C[Prioritize Backlog]
-    C --> D[Ongoing Scope Management]
+    A[Gather Requirements] --> B[Define User Stories]
+    B --> C[Duplicate if needed: Frontend / Backend]
+    C --> D[Prioritize Backlog]
+    D --> E[Ongoing Scope Management]
     
     subgraph Kanban Board
         B_card[User Story Card] 
-        C_card[To Do / In Progress / In Review / Done] 
-        D_card[Updated Cards Reflect Scope]
+        C_card[To Do / Ready / In Progress / In Review / Done] 
+        D_card[Updated Cards Reflect Scope Changes]
     end
     
+    A --> B
     B --> B_card
     C --> C_card
     D --> D_card
+    E --> D_card
 ```
