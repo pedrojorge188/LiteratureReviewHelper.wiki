@@ -15,3 +15,6 @@ This is the cornerstone of our team strategy. In construction, where dependencie
 | Improve Productivity       | The team becomes more self-managed and capable of resolving issues locally without waiting for external intervention. |
 
 **Action:** Encourage knowledge sharing so that specialists develop supporting skills in related areas.
+
+**DA referencce:**
+> Construction -> Accelerate Value Delivery, Team members maintain their core expertise while developing additional skills in related areas, enabling them to switch between tasks as needed. This versatility prevents bottlenecks, reduces handoffs, and allows the team to resolve issues independently. By combining depth and breadth, generalizing specialists support Lean Kanban goals of maximizing flow, minimizing waste, and accelerating value delivery.
