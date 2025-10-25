@@ -34,6 +34,10 @@ flowchart TD
     I:::step -->|Transparency & Documentation| End[Project Kickoff Complete]
 
 ```
+
+**DA reference:**
+> Inception -> Develop Common Vision -> Communicate the Vision, The Kickoff Meeting is the team primary method to communicate the project vision and align all stakeholders at the start of Inception. It provides a transparent, collaborative forum to share objectives, scope, and delivery strategy, ensuring everyone understands how the team intends to proceed. This approach effectively builds a shared understanding, strengthens team cohesion, and publicly signals the official start of the project
+
 ## Weekly Meeting
 
 The **Weekly Meeting** is used to ensure quick alignment on development progress, identifying blockers,
@@ -96,3 +100,6 @@ flowchart TD
 
 C:::step -->|Stakeholder feedback| E
 ```
+
+**DA reference:**
+> Ongoing -> Govern Team -> Provide Transparency, The team conducts Milestone Reviews to provide transparency and maintain alignment with stakeholders. By demonstrating the current state of the solution and gathering direct feedback, the team ensures progress is visible, risks are addressed early, and expectations remain clear.
