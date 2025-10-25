@@ -12,5 +12,3 @@ Our code development strategy ensures **consistent, maintainable, and readable c
 - **Requirement**: At least **30% of code lines must be comments**.  
 - Comments should focus on **business logic and design decisions**, not only code description.  
 - Use **docstrings** for functions, classes (if applicable), and modules.  
-
-DAD Justification: Decision points, and why?
