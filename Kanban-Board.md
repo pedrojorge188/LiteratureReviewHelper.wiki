@@ -130,7 +130,7 @@ The **Definition of Done** guarantees that every completed task represents **a f
 ---
 
 **DA reference:**
-> Construction -> Accelerate Value Delivery -> Verify Quality of Work, The team uses a Definition of Done (DoD) to ensure every deliverable meets agreed quality, testing, and documentation standards — providing a clear service-level agreement that builds stakeholder trust and verifies work is truly complete and ready for release.
+> Construction -> Accelerate Value Delivery -> Verify Quality of Work, The team uses a Definition of Ready (DoR) and Definition of Done (DoD) to create a shared understanding with stakeholders about what work can be started and what constitutes a completed deliverable. The DoR ensures that inputs meet agreed-upon quality criteria, preventing delays and rework, while the DoD guarantees that outputs meet stakeholder expectations and quality standards. This practice increases transparency, trust, and predictability, aligning with DA’s focus on disciplined governance and consistent delivery of high-quality solutions.
 
 ## State Transitions
 
