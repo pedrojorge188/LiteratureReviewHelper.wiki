@@ -103,7 +103,7 @@ Only items meeting the DoR criteria can move from **To Do → Ready**.
 
 ---
 
-## DA reference:**
+**DA reference:**
 > Construction -> Address Changing Stakeholder needs -> Explore Stakeholder Needs, The team uses a Definition of Ready (DoR) to ensure stakeholder needs are clearly understood, feasible, and aligned with value before work begins — providing a simple quality gate that promotes collaboration, clarity, and readiness for execution.
 
 ## Definition of Done (DoD)
