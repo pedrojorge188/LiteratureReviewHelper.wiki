@@ -23,3 +23,13 @@ MoSCoW Method: Each work item is rated as:
 - Should: Important; should be done but can be deferred if needed.
 - Could: Nice-to-have; optional for the current cycle.
 - Won’t: Not in scope for now; will not be done.
+
+### Post-Completion Review Before Merge
+
+Before merging a completed task, the team member responsible must:
+
+Update the task description to clearly summarize what was done, including any technical decisions, approaches, or relevant details that may help future maintenance or review.
+
+Record the time spent, indicating approximately how many hours the task required from start to finish.
+
+This ensures consistent documentation, supports more accurate effort forecasting, and promotes continuous improvement through better visibility into actual work effort.
