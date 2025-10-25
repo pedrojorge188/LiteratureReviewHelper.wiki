@@ -25,3 +25,9 @@ We use the Microsoft 365 Share (SharePoint/OneDrive) for assets requiring collab
   1. Client Documentation.
   2. Prototypes, Wireframes, and Final Deliverables.
 - **Risk Mitigation**: We rely on the versioning functionalities of M365 to restore documents.
+
+**DA reference:**
+> Construction -> Accelerate Value Delivery -> Manage Assets, The team chose a hybrid approach with Git and Microsoft 365 to balance technical control and easy collaboration.
+Git manages source code and technical documents with versioning, traceability, and quality control.
+Microsoft 365 provides shared folders for client documents, prototypes, and deliverables, making collaboration simple for all stakeholders.
+This setup keeps work organized, traceable, and efficient without adding unnecessary complexity.
