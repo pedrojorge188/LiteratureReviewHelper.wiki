@@ -45,20 +45,8 @@ Rather than relying on rigid processes or complex tools, we focus on **shared aw
 
 ---
 
-### **3. Classify and Score Risks**
-- Quickly assess each risk by **impact** and **likelihood**.  
-- No need for numeric scoring a shared team judgment is enough:  
-  - **High:** Needs immediate mitigation.  
-  - **Medium:** Monitor closely, mitigation planned.  
-  - **Low:** Acknowledge, minimal follow-up needed.  
-
-**Outcome:** Prioritized awareness of which risks need the most attention.
-
----
-
-### **4. Address and Track Risks**
+### **3. Address and Track Risks**
 - Apply simple mitigation or response actions.  
-- Assign an **owner** to follow up and ensure updates are visible.  
 - Track the risk on the **Kanban board** as a dedicated **`Risk` card** or **tag** alongside related work items.  
 
 **Examples of actions:**
