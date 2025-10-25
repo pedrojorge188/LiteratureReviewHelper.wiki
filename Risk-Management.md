@@ -1,17 +1,98 @@
-## Risk Management
+# Risk Management
 
-Managing risks helps keep work flowing and value delivery smooth. Our approach is informal and focuses on **communication and collaboration** rather than rigid processes. The goal is to spot problems early, talk about them openly, and act quickly.
+Effective **Risk Management** ensures that the team can maintain flow and deliver value consistently, even when facing uncertainty.  
+Our approach is **Lean and collaborative**, emphasizing communication over bureaucracy and visibility over documentation.
 
-- **Choose Risk Strategy:** Align risk actions with project value.  
-  Keep it simple – decide together how to handle risks, focusing on the ones that really matter. The goal isn’t to create complex plans but to make sure everyone knows what’s important.
+---
 
-- **Identify Risks:** Team discusses and lists potential issues.  
-  Talk openly about possible problems. Write them down somewhere visible so the whole team can see and contribute. This keeps everyone aware and ready to help.
+## Purpose
 
-- **Classify and Score Risks:** Evaluate severity to prioritize attention.  
-  Quickly decide which risks are serious and which can be monitored. No need for complicated scoring – just a shared understanding of what needs attention first.
+The goal of risk management in our workflow is to **spot problems early, discuss them openly, and act quickly**.  
+Rather than relying on rigid processes or complex tools, we focus on **shared awareness** and **simple actions** that help keep delivery smooth.
 
-- **Address a Threat:** Apply simple mitigation actions and track on the Kanban board.  
-  Take action where needed, assign someone to follow up, and keep it visible. The Kanban board helps the team see what’s happening and stay coordinated.
+---
 
-**Goal:** Keep work moving, reduce surprises, and make sure everyone is talking and helping each other.
+## Core Principles
+
+1. **Transparency:** Risks must be visible to everyone.  
+2. **Collaboration:** Managing risks is a team responsibility, not an individual one.  
+3. **Simplicity:** Keep the process light, practical, and focused on what matters.  
+4. **Action-Orientation:** Every risk should have an owner and a clear next step.  
+
+---
+
+## Workflow for Risk Management
+
+### **1. Choose Risk Strategy**
+- Align risk management actions with **project value**.  
+- Decide together **how to handle risks** avoid overengineering the process.  
+- Focus only on the **risks that truly impact value or delivery**.
+
+**Outcome:** Shared understanding of the level of attention and mitigation needed.
+
+---
+
+### **2. Identify Risks**
+- During planning, refinement, or stand-ups, discuss potential risks openly.  
+- Capture them as **cards on the Kanban board** using the **`Risk` tag** for clear visibility.  
+- Each risk should have a short description and an identified owner.  
+
+**Examples of common risks:**
+- Dependency on an external team or system.  
+- Unclear requirements or changing scope.  
+- Technical uncertainty or unfamiliar technology.  
+- Capacity or resource limitations.  
+
+---
+
+### **3. Classify and Score Risks**
+- Quickly assess each risk by **impact** and **likelihood**.  
+- No need for numeric scoring a shared team judgment is enough:  
+  - **High:** Needs immediate mitigation.  
+  - **Medium:** Monitor closely, mitigation planned.  
+  - **Low:** Acknowledge, minimal follow-up needed.  
+
+**Outcome:** Prioritized awareness of which risks need the most attention.
+
+---
+
+### **4. Address and Track Risks**
+- Apply simple mitigation or response actions.  
+- Assign an **owner** to follow up and ensure updates are visible.  
+- Track the risk on the **Kanban board** as a dedicated **`Risk` card** or **tag** alongside related work items.  
+
+**Examples of actions:**
+- Add buffer time for high-impact dependencies.  
+- Spike or prototype to explore technical uncertainty.  
+- Split risky tasks into smaller, manageable increments.  
+
+---
+
+## Integration with the Kanban Board
+
+Risks are represented **directly on the Kanban board** for full transparency.
+
+**How to represent a risk:**
+- Add the **`Risk` tag** to any card that carries a potential issue or uncertainty.  
+- Alternatively, create a **dedicated “Risk Card”** if the item requires active tracking or mitigation work.  
+- Keep all risk-related cards visible until they are either resolved or accepted as residual risks.  
+
+**Visibility rules:**
+- Risk tags must remain visible in all columns (Ready, In Progress, In Review, etc.).  
+- Risk cards should move through the board just like normal work items, with their own owner and context.  
+
+**Goal:** Risks are treated as first-class citizens in the workflow**visible, discussed, and managed** as part of daily operations.
+
+---
+
+## Outcome
+
+By integrating risk management into the Kanban process, the team achieves:
+- Early detection of potential blockers.  
+- Shared understanding of challenges and responsibilities.  
+- Reduced surprises and last-minute escalations.  
+- Continuous learning about risk patterns and mitigations.  
+
+---
+
+*Risk management is not about avoiding failure it’s about making uncertainty visible, manageable, and shared by the entire team.*
