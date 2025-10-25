@@ -102,4 +102,4 @@ C:::step -->|Stakeholder feedback| E
 ```
 
 **DA reference:**
-> Ongoing -> Govern Team -> Provide Transparency, The team conducts Milestone Reviews to provide transparency and maintain alignment with stakeholders. By demonstrating the current state of the solution and gathering direct feedback, the team ensures progress is visible, risks are addressed early, and expectations remain clear.
+> Ongoing -> Govern Team -> Provide Transparency, The team conducts lightweight milestone reviews to provide transparency and validate progress at regular intervals. By demonstrating the solution and obtaining direct stakeholder feedback, the team enables informed go-forward decisions while minimizing overhead. This approach ensures consistent, low-cost governance and maintaining agility without the burden of formal, document-heavy reviews.
