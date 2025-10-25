@@ -90,9 +90,5 @@ Risks are represented **directly on the Kanban board** for full transparency.
 By integrating risk management into the Kanban process, the team achieves:
 - Early detection of potential blockers.  
 - Shared understanding of challenges and responsibilities.  
-- Reduced surprises and last-minute escalations.  
-- Continuous learning about risk patterns and mitigations.  
 
 ---
-
-*Risk management is not about avoiding failure it’s about making uncertainty visible, manageable, and shared by the entire team.*
