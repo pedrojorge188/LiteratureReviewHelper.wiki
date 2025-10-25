@@ -4,6 +4,9 @@ Our team follows a Lean, continuous intake approach to manage new work efficient
 ## Consider and accept new work 
 Incoming work is evaluated to determine whether it is ready to be worked on. The team ensures that work items meet the Definition of Ready (DoR) before being pulled into the Kanban workflow. This avoids bottlenecks caused by unclear or incomplete tasks and ensures that every card on the board is actionable.
 
+**DA reference:**
+> On going -> Intake work -> Consider new work & Accept new work, The team adopted a Lean, continuous intake approach for managing new work. This decision aligns with the principles of flow efficiency and pull-based work management central to Kanban. Rather than planning large batches of work upfront, we continuously evaluate, prioritize, and pull new tasks only when capacity allows, ensuring that the team remains focused on finishing ongoing items before starting new ones. 
+
 ## Work priorization
 To ensure the team delivers value efficiently, work items are prioritized based on desired outcomes and functional improvements, with a clear process for team and product owner involvement.
 
