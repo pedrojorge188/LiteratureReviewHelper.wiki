@@ -80,3 +80,6 @@ By integrating risk management into the Kanban process, the team achieves:
 - Shared understanding of challenges and responsibilities.  
 
 ---
+
+**DA reference:**
+> Ongoing -> Address Risk -> Choose Risk Strategy, Identify Risks, Classify and Score Risks, & Address a Threat, The team selected the decision points Choose Risk Strategy, Identify Risks, Classify and Score Risks, and Address a Threat to build a lightweight, practical risk management approach. We tailored our strategy to fit our Lean Kanban context, focusing only on risks that impact value and flow. Risks are identified collaboratively during team discussions, ensuring early detection and shared awareness. We classify risks qualitatively by severity to prioritize critical issues quickly, and address threats through simple, transparent mitigation actions that keep work moving smoothly without unnecessary process overhead.
