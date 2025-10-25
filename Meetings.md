@@ -76,6 +76,9 @@ flowchart TD
     G:::step -->|Clarity on Next Steps| H[Weekly Sync Complete]
 ```
 
+**DA reference:**
+> Construction -> Produce a Pontecially Consumable Solution -> Organize the Work, The team chose a Weekly Meeting to plan, coordinate, and guide their work in a lightweight, recurring fashion. During the meeting, team members align on progress, expose blockers, share knowledge, and adjust priorities, which ensures the work is organized effectively for the upcoming week. This approach ensures the team plans small batches of work, coordinates frequently, and adjusts as situations evolve. It provides transparency, enables timely interventions, and helps maintain focus on delivering value while minimizing overhead.
+
 ## Milestone Review
 In the **Milestone Review** the team synchronizes with as many stakeholders as possible, making a demonstration of the current state of the solution and gathering feedback directly from the most relevant stakeholders. In the end, stakeholders are asked to make a go-forward decision.
 
