@@ -23,4 +23,4 @@ flowchart LR
 ```
 
 
-DAD reference: Inception -> Explore Scope -> Explore Usage, The team chose to work solely with User Stories on the Kanban board. This aligns with Kanban’s focus on continuous flow over hierarchical structures, keeping the workflow simple, visual, and value-driven. Each User Story directly represents a deliverable piece of value, minimizing overhead and maintaining execution focus.
+**DAD reference:** Inception -> Explore Scope -> Explore Usage, The team chose to work solely with User Stories on the Kanban board. This aligns with Kanban’s focus on continuous flow over hierarchical structures, keeping the workflow simple, visual, and value-driven. Each User Story directly represents a deliverable piece of value, minimizing overhead and maintaining execution focus.
