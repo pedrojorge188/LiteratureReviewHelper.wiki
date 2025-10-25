@@ -27,7 +27,7 @@ flowchart LR
 
 ---
 
-## 📊 Column Definitions
+## Column Definitions
 
 ### **To Do**
 - Contains **all approved and prioritized** work items that are not yet ready for implementation.  
