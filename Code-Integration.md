@@ -1,4 +1,4 @@
-Code Integration Strategy
+### Code Integration Strategy
 
 Our code integration strategy ensures **quality, traceability, and continuous integration** in alignment with Lean and Agile principles.
 
