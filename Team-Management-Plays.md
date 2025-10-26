@@ -13,9 +13,6 @@ At project start and after major changes in context or team composition.
 * Clarity on how the team works
 * Adaptable structure that fits availability and goals
 
-**DA reference:**
-> Inception -> Form Team, The team consciously defined only three core roles (Product Owner, Architecture Owner, Team Member). This minimalist structure aligns with the DA principle of "optimizing the whole" and is ideal for our small team. It reduces bureaucratic hand-offs, encourages collaborative ownership, and fosters cross-functional learning as team members share responsibilities for testing, development, and documentation.
-
 ## Establish the Team Rhythm
 Set a predictable cadence of collaboration through regular meetings and asynchronous updates, ensuring alignment and momentum.
 
