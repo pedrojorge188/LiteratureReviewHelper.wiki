@@ -6,9 +6,9 @@ At project start and whenever major shifts in objectives or context occur.
 
 ### Steps to achieve
 1. Conduct a kickoff meeting with all stakeholders and team members
-2. Have stakeholders clearly present the problem, goals, and expected outcomes
-3. Encourage the team to ask clarifying questions and document the shared understanding
-4. Capture the agreed vision in a concise, visible format accessible to everyone
+2. Have stakeholders present the main problem, goals, and expected outcomes.
+3. Allow the team to ask clarifying questions to ensure full understanding
+4. Record the problem statement, goals, and expectations in a shared digital document accessible to everyone
 
 ### Outcomes
 * Shared purpose and direction across the team
