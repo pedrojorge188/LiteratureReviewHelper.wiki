@@ -85,6 +85,21 @@ flowchart LR
 
 ---
 
+### State Transitions
+
+| **From** | **To** | **Trigger / Action** | **Validation** |
+|-----------|--------|----------------------|----------------|
+| To Do | Ready | Task refined and meets DoR | Product Owner / Team Lead approval |
+| Ready | In Progress | Developer pulls task when capacity allows | Self-assigned; WIP limits respected |
+| In Progress | In Review | Development complete, code pushed | Peer review requested; CI checks run |
+| In Review | Done | Review passed, merge completed | Reviewer validates DoD and merges PR |
+
+**Golden Rule:**  
+> A task must never move forward unless it **meets all entry criteria** for the next column.  
+> This preserves workflow integrity and keeps the Kanban board a reliable source of truth.
+
+---
+
 ## Definition of Ready (DoR)
 
 The **Definition of Ready** ensures that every task entering the workflow is **clear, feasible, and actionable**.  
@@ -129,19 +144,6 @@ The **Definition of Done** guarantees that every completed task represents **a f
 
 **DA reference:**
 > Construction -> Accelerate Value Delivery -> Verify Quality of Work, The team uses a Definition of Ready (DoR) and Definition of Done (DoD) to create a shared understanding with stakeholders about what work can be started and what constitutes a completed deliverable. The DoR ensures that inputs meet agreed-upon quality criteria, preventing delays and rework, while the DoD guarantees that outputs meet stakeholder expectations and quality standards. This practice increases transparency, trust, and predictability, aligning with DA’s focus on disciplined governance and consistent delivery of high-quality solutions.
-
-## State Transitions
-
-| **From** | **To** | **Trigger / Action** | **Validation** |
-|-----------|--------|----------------------|----------------|
-| To Do | Ready | Task refined and meets DoR | Product Owner / Team Lead approval |
-| Ready | In Progress | Developer pulls task when capacity allows | Self-assigned; WIP limits respected |
-| In Progress | In Review | Development complete, code pushed | Peer review requested; CI checks run |
-| In Review | Done | Review passed, merge completed | Reviewer validates DoD and merges PR |
-
-**Golden Rule:**  
-> A task must never move forward unless it **meets all entry criteria** for the next column.  
-> This preserves workflow integrity and keeps the Kanban board a reliable source of truth.
 
 ---
 
