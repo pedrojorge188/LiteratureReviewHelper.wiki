@@ -27,6 +27,9 @@ Continuously during development and prior to key integration or release mileston
   * API Testing: verify correctness, reliability, and error handling first
   * Usability Testing: validate critical workflows and user experience after core functions are stable
 
+**DA Reference:**
+> Inception > Develop a Test Strategy > Level of Detail of Test Plan, The team chose a Lightweight overview because it provides clear, concise, and practical guidance for the team while remaining concise and practical. Additionally, there is no risk of senior developers overlooking it.
+
 ### Outcomes
 * Reliable, user-friendly solution with minimal test overhead
 * Team-wide understanding of testing priorities
