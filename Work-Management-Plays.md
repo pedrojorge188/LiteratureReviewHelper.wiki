@@ -212,3 +212,19 @@ Update the task description to clearly summarize what was done, including any te
 Record the time spent, indicating approximately how many hours the task required from start to finish.
 
 This ensures consistent documentation, supports more accurate effort forecasting, and promotes continuous improvement through better visibility into actual work effort.
+
+## Prioritize Collaboratively
+Prioritize tasks based on value, risk, and feasibility, ensuring alignment between team and stakeholders.
+
+### When to use
+Whenever backlog or new work items require ordering or selection.
+
+### Steps to achieve
+1. Discuss items as a team to balance technical effort and business value
+2. Apply the MoSCoW method (Must, Should, Could, Won’t) to classify priorities
+3. If consensus isn’t reached, the Product Owner makes the final call
+
+### Outcomes
+* Transparent prioritization decisions
+* Balanced focus between strategic outcomes and operational tasks
+* Shared ownership of planning and delivery
