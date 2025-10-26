@@ -16,6 +16,21 @@ Throughout coding and review activities.
 * Easier collaboration and onboarding
 * Reduced defects due to misinterpretation
 
+## Testing
+Adopt a simple, effective testing approach that ensures system stability and usability without heavy overhead. Keep it practical and maintainable for a small team.
+
+### When to use
+Continuously during development and prior to key integration or release milestones.
+
+### Steps to achieve
+1. Follow a two-step testing sequence
+  * API Testing: verify correctness, reliability, and error handling first
+  * Usability Testing: validate critical workflows and user experience after core functions are stable
+
+### Outcomes
+* Reliable, user-friendly solution with minimal test overhead
+* Team-wide understanding of testing priorities
+
 ## Code Integration
 Keep the main branch stable while ensuring quality and traceability by integrating code frequently through disciplined pull requests.
 
