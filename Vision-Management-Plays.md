@@ -1,6 +1,57 @@
-# Documenting Scope
+## Establish a Shared Vision
+Create a common understanding of the problem, goals, and outcomes among stakeholders and the team. The vision serves as the north star for decisions, prioritization, and solution design.
 
-Our scope management follows a **Lean/Agile workflow**, User Stories, and continuous backlog refinement to ensure clarity and alignment.
+### When to use
+At project start and whenever major shifts in objectives or context occur.
+
+### Steps to achieve
+1. Conduct a kickoff meeting with all stakeholders and team members
+2. Have stakeholders clearly present the problem, goals, and expected outcomes
+3. Encourage the team to ask clarifying questions and document the shared understanding
+4. Capture the agreed vision in a concise, visible format accessible to everyone
+
+### Outcomes
+* Shared purpose and direction across the team
+* Stronger alignment between business goals and technical work
+* Reduced risk of rework due to unclear expectations
+
+## Align Technical Work with the Vision
+Use the project vision to guide design, development, and prioritization decisions. Ensure all technical efforts directly support the agreed goals.
+
+### When to use
+During planning, implementation, and review of all features or changes.
+
+### Steps to achieve
+1. Refer to the vision when discussing new solutions or changes
+2. Validate that each proposed solution supports the stated outcomes
+3. Review progress periodically to ensure technical direction remains aligned
+
+### Outcomes
+* Coherent, purpose-driven technical work
+* Clear linkage between tasks and strategic outcomes
+* Improved decision-making consistency across the team
+
+## Provide Ongoing Feedback
+Establish a feedback loop between the team and stakeholders to ensure evolving technical work remains feasible and aligned with priorities.
+
+### When to use
+Regularly during development, especially when new constraints or insights emerge.
+
+### Steps to achieve
+1. Communicate any technical limitations or risks early
+2. Discuss and propose refinements to maintain feasibility
+3. Adjust goals collaboratively while preserving overall vision alignment
+
+### Outcomes
+* Early detection of misalignment or constraints
+* Informed stakeholders and realistic delivery expectations
+* Continuous synchronization between business intent and technical execution
+
+## Document the Scope
+Capture and manage the project scope through User Stories and continuous backlog refinement. Keep scope visible, flexible, and aligned with stakeholder needs by mapping all work directly on the Kanban board.
+
+### When to use
+Throughout the project lifecycle - from initial requirement gathering to ongoing scope updates.
 
 ```mermaid
 flowchart LR
@@ -22,23 +73,10 @@ flowchart LR
     E --> D_card
 ```
 
-**DAD reference:** 
+**DA reference:** 
 > Inception -> Explore Scope -> Explore Usage, The team chose to work solely with User Stories on the Kanban board. This aligns with Kanban’s focus on continuous flow over hierarchical structures, keeping the workflow simple, visual, and value-driven. Each User Story directly represents a deliverable piece of value, minimizing overhead and maintaining execution focus.
 
-# Vision Strategy
-
-Our Vision Strategy ensures that the team and stakeholders have a **shared understanding of the problem, goals, and expected outcomes**, guiding technical work throughout the project.
-
-## 1. Conduct a Kickoff Meeting
-- Invite all key stakeholders and team members.  
-- Ask stakeholders to present the **main problem, goals, and expected outcomes**.  
-- Allow the team to ask **clarifying questions** to ensure full understanding.
-
-## 3. Align Technical Work
-- Use the documented vision to guide **solution exploration and implementation**.  
-- Continuously check that proposed solutions **support stakeholder goals**.
-
-## 4. Provide Ongoing Feedback
-- Identify any **technical limitations** that may affect the vision.  
-- Communicate constraints and propose **refinements to stakeholders**.  
-- Ensure adjustments keep the vision **achievable and aligned with priorities**.
+### Outcomes
+* Transparent and traceable scope management
+* Continuous alignment between stakeholder intent and technical execution
+* Simplified, flow-based scope governance without heavy documentation
