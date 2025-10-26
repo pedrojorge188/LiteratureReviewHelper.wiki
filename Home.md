@@ -1,4 +1,4 @@
-# Way of Working
+# Our Way of Working
 Our team consists of students with **limited availability**, so our Way of Working (WoW) is designed to be **lightweight, flexible, and effective**, following **Lean principles**.
 
 ## Team Spirit & Principles
