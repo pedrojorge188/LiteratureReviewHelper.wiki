@@ -68,6 +68,15 @@ flowchart TD
     CHANGELOG -- Yes --> MERGE
     CHANGELOG -- No --> PR[Blocked]
 ```
+
+**DA Reference:**
+> Construction > Accelerate Value Delivery > Choose an SCM Branching Strategy, The team chose a Branch by task/story approach (feature-branch) as it promotes clean version control and reduces merge conflicts by isolating work per feature. It also supports parallel development, allowing multiple team members to work independently without interfering with each other’s code
+
+> Construction > Accelerate Value Delivery > Maintain Traceability, The team chose to maintain traceability manually. Even though it requires additional manual effort, this approach trades speed for greater confidence, auditability, and contextual clarity.
+
+> Construction > Accelerate Value Delivery > Optimize Work & Construction > Accelerate Value Delivery > Verify Quality of Work, The team chose Informal reviews, Quality checklist, Static analysis and Definition of Done as informal reviews (code/peer review) present an excellent opportunity to exchange not only technical knowledge of the tech stack, but also knowledge of the solution without the overhead imposed by a formal review; creating a quality checklist that reviewers must verify before approving new code makes the process more objective and guarantees that a minimum level of quality of the product, while also increasing the chance that what the team develops meets customer expectations.
+
+
 ### Outcomes
 * High-quality, traceable commits
 * Stable main branch
