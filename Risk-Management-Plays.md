@@ -1,5 +1,3 @@
-# Risk Management
-
 Effective **Risk Management** ensures that the team can maintain flow and deliver value consistently, even when facing uncertainty.  
 Our approach is **Lean and collaborative**, emphasizing communication over bureaucracy and visibility over documentation.
 
