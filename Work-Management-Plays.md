@@ -221,6 +221,10 @@ Whenever backlog or new work items require ordering or selection.
 
 ### Steps to achieve
 1. Discuss items as a team to balance technical effort and business value
+
+**DA reference:**
+> On going -> Intake work -> Priorize work (what), This approach emphasizes making prioritization decisions based on value delivery, risk reduction, and stakeholder needs. By considering both desired outcomes and functional improvements, the team ensures that each work item contributes meaningfully to business objectives while maintaining a healthy balance between innovation, maintenance, and risk management.
+
 2. Apply the MoSCoW method (Must, Should, Could, Won’t) to classify priorities
 
 
