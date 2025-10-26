@@ -222,6 +222,12 @@ Whenever backlog or new work items require ordering or selection.
 ### Steps to achieve
 1. Discuss items as a team to balance technical effort and business value
 2. Apply the MoSCoW method (Must, Should, Could, Won’t) to classify priorities
+
+
+**DA reference:**
+> On going -> Intake work -> Priorize Work (how), The team uses the MoSCoW method for its simplicity, collaboration, and fit with our Lean, Kanban-based workflow. This approach helps the team and Product Owner quickly classify work as Must, Should, Could, or Won’t without complex analysis—ideal for our academic context.
+MoSCoW enables transparent, efficient prioritization that balances value, effort, and feasibility while maintaining flow and minimizing bureaucracy.
+
 3. If consensus isn’t reached, the Product Owner makes the final call
 
 ### Outcomes
