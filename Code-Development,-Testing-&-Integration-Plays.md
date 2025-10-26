@@ -31,20 +31,6 @@ Continuously during development and prior to key integration or release mileston
 * Reliable, user-friendly solution with minimal test overhead
 * Team-wide understanding of testing priorities
 
-## Defect Management
-Track, communicate, and address defects quickly to maintain flow and prevent recurring issues.
-
-### When to use
-Whenever a defect is detected — during development, testing, or user review.
-
-### Steps to achieve
-1. Make defects visible by creating new tasks in the Kanban board
-2. Defects found during development can be fixed immediatelly
-
-### Outcomes
-* Clear visibility into system stability and quality
-* Reduced technical debt and faster resolution time
-
 ## Code Integration
 Keep the main branch stable while ensuring quality and traceability by integrating code frequently through disciplined pull requests.
 
@@ -82,3 +68,17 @@ flowchart TD
 ### Outcomes
 * High-quality, traceable commits
 * Stable main branch
+
+## Defect Management
+Track, communicate, and address defects quickly to maintain flow and prevent recurring issues.
+
+### When to use
+Whenever a defect is detected — during development, testing, or user review.
+
+### Steps to achieve
+1. Make defects visible by creating new tasks in the Kanban board
+2. Defects found during development can be fixed immediately
+
+### Outcomes
+* Clear visibility into system stability and quality
+* Reduced technical debt and faster resolution time
