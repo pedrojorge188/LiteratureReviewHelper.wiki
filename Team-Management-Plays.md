@@ -25,6 +25,22 @@ At project start and after major changes in context or team composition.
 
 > A more specialized role set (e.g., separate Business Analyst, Tester, Integrator) was rejected because we lack the personnel to fill them without creating obstacles. Specialization would also limit the valuable, full-stack learning experience for every team member.
 
+## Establish the Team Rhythm
+Set a predictable cadence of collaboration through regular meetings and asynchronous updates, ensuring alignment and momentum.
+
+### When to use it
+From project inception and throughout delivery.
+
+### Steps
+1. Hold a weekly sync (≤45 minutes) for priorities, blockers, and progress.
+2. Use asynchronous channels (Teams, Kanban comments) for updates.
+3. Keep the Kanban board the single source of truth.
+
+### Outcomes
+* Consistent team coordination.
+* Transparent view of progress.
+* Predictable delivery flow.
+
 ## Optimize the Team for Flow
 Structure the team to maximize value flow and minimize waste by developing generalizing specialists — individuals who maintain core expertise while building supporting skills in related areas. This flexibility keeps work moving smoothly across the Kanban system.
 
