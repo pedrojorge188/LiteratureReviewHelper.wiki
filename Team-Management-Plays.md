@@ -41,6 +41,22 @@ From project inception and throughout delivery.
 * Transparent view of progress.
 * Predictable delivery flow.
 
+## Build a Transparent Team Culture
+Promote openness, visibility and collaboration so decisions and progress are always clear.
+
+### When to use it
+Throughout the whole project lifecycle.
+
+### Steps
+1. Make all work visible on shared tools
+2. Encourage open discussion of challenges and trade-offs
+3. Celebrate finished work and knowledge sharing
+
+### Outcomes
+* Shared accountability
+* Stronger collaboration
+* Informed decision making
+
 ## Optimize the Team for Flow
 Structure the team to maximize value flow and minimize waste by developing generalizing specialists — individuals who maintain core expertise while building supporting skills in related areas. This flexibility keeps work moving smoothly across the Kanban system.
 
