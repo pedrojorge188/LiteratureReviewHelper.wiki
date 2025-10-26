@@ -25,16 +25,16 @@ flowchart LR
 
 ---
 
-## Column Definitions
+### Column Definitions
 
-### **To Do**
+#### **To Do**
 - Contains **all approved and prioritized** work items that are not yet ready for implementation.  
 - Tasks here may need further refinement, clarification, or technical validation.  
 - Only items with a **clear owner and priority** move forward to **Ready**.
 
 ---
 
-### **Ready**
+#### **Ready**
 - Represents work items that have passed **refinement** and meet the **Definition of Ready (DoR)**.  
 - These items are fully actionable and can be pulled into **In Progress** as soon as capacity allows.  
 - Ensures smooth flow and prevents waste caused by unclear or incomplete work.
@@ -48,7 +48,7 @@ flowchart LR
 
 ---
 
-### **In Progress**
+#### **In Progress**
 - Represents active work being developed.  
 - Each card corresponds to one **atomic piece of deliverable value** (e.g., a single User Story, Bug Fix, or Technical Task).  
 - Team members **pull work** into this column rather than being assigned.
@@ -60,7 +60,7 @@ flowchart LR
 
 ---
 
-### **In Review**
+#### **In Review**
 - The work has been completed by the assignee and is pending **peer review and validation**.  
 - The reviewer verifies code quality, completeness, and compliance with standards.
 
@@ -72,7 +72,7 @@ flowchart LR
 
 ---
 
-### **Done**
+#### **Done**
 - Represents tasks that have passed review, validation, and merge.  
 - The card is **finalized by the reviewer** (not by the developer).  
 - Reflects **stable, traceable, and deployable work**.
