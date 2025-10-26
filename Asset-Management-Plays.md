@@ -1,13 +1,13 @@
 Our asset management is a hybrid approach, balancing technical rigor (Version Control) with rapid collaboration (Shared Folders) to optimize the value flow (Lean) and ensure explicit policies (Kanban). The goal is to optimize the value flow, ensuring traceability and quick feedback.
 
-## Asset Domains
-- **Technical Truth (Version Control)**: Focus on code, operational documentation, and traceability.
-- **Collaboration (Shared Folders)**: Focus on simple access, client documents, and deliverables.
-
 **DA reference:**
 > Construction -> Accelerate Value Delivery -> Manage Assets, The team chose a hybrid asset management approach as it balances technical rigor (Git) with collaboration speed (Shared folders) to optimize value flow and ensure traceability.
 Git serves as the Single Source of Technical Truth for code and version control, while shared folders (on an M365 Share) hosts deliverables, prototypes, and communication artifacts for professors and non-technical stakeholders.
 This Lean strategy accelerates feedback and value delivery while maintaining compliance and auditability — Git ensures integrity, and Share ensures accessibility.
+
+## Asset Domains
+- **Technical Truth (Version Control)**: Focus on code, operational documentation, and traceability.
+- **Collaboration (Shared Folders)**: Focus on simple access, client documents, and deliverables.
 
 ## Manage Technical Assets with Git
 Use Git as the Single Source of Technical Truth for all project-related code, models, and operational documentation.
