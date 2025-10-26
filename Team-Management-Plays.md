@@ -76,7 +76,7 @@ Throughout the project, especially when bottlenecks or uneven workloads appear o
 * Reduced waiting time and fewer handoffs between roles
 * Faster delivery and smoother value flow across the system
 
-## Collaborative Governance Practices
+## Establish Collaborative Governance Practices
 Establish governance practices that empower the team to self-organize, maintain transparency, and co-own the vision with stakeholders. Governance should enable autonomy and accountability, not control.
 
 ### When to use
