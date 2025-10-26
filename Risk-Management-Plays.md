@@ -56,7 +56,7 @@ Rather than relying on rigid processes or complex tools, we focus on **shared aw
 
 ---
 
-## Integration with the Kanban Board
+## Integrate with the Kanban Board
 
 Risks are represented **directly on the Kanban board** for full transparency.
 
