@@ -1,5 +1,3 @@
-# Release Plan
-
 ```mermaid
 flowchart TD
     Inception[Inception Phase] --> Construction[Construction Phase] --> Transition[Transition Phase]
