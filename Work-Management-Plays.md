@@ -1,5 +1,3 @@
-# Kanban Board – Workflow & Governance
-
 The **Kanban Board** is the team’s primary tool for **visualizing, managing, and improving the flow of work**.  
 It embodies our **Lean-Agile principles**, ensuring transparency, continuous delivery, and sustainable pace.
 
