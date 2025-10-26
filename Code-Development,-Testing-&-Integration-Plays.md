@@ -23,7 +23,7 @@ Adopt a simple, effective testing approach that ensures system stability and usa
 Continuously during development and prior to key integration or release milestones.
 
 ### Steps to achieve
-1. Follow a two-step testing sequence
+1. Each developer must follow a two-step testing sequence
   * API Testing: verify correctness, reliability, and error handling first
   * Usability Testing: validate critical workflows and user experience after core functions are stable
 
