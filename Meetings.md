@@ -1,10 +1,8 @@
-# Meetings
-
 Our team follows a **Lean meeting structure**, keeping sessions short, purpose-driven, and focused on producing clear outcomes. Meetings serve as synchronization points to ensure alignment between students (team members) and stakeholders, considering our limited collective availability.  
 
 ---
 
-## Kickoff Meeting Strategy
+## Kickoff Meeting
 
 The **Kickoff Meeting** marks the start of the project lifecycle and represents our **Sprint 0** where we align on goals, expectations, structure, and collaboration methods before development begins.  
 This meeting ensures that every participant (both team and client) understands the project vision, scope, and delivery roadmap.
