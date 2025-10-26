@@ -230,6 +230,9 @@ MoSCoW enables transparent, efficient prioritization that balances value, effort
 
 3. If consensus isn’t reached, the Product Owner makes the final call
 
+**DA reference:**
+> On going -> Intake work -> Prioritize Strategic Items (What) & Prioritize Small Work items (Who), The team collectively prioritizes work, balancing value with technical feasibility and dependencies. If consensus isn’t reached, the Product Owner makes the final decision to stay aligned with stakeholder priorities. This approach fosters shared ownership and transparency while keeping decisions consistent with business goals.
+
 ### Outcomes
 * Transparent prioritization decisions
 * Balanced focus between strategic outcomes and operational tasks
