@@ -109,10 +109,9 @@ Only items meeting the DoR criteria can move from **To Do → Ready**.
 1. **Clarity:** The User Story or task is clearly described and understood by the team.  
 2. **Acceptance Criteria:** Are defined, measurable, and testable.  
 3. **Dependencies:** Identified, resolved, or clearly noted.  
-4. **Estimation:** The team has provided an agreed effort estimate (if required).  
-5. **Value Alignment:** The task contributes to a defined outcome or sprint goal.  
-6. **Feasibility:** There are no blockers preventing execution.  
-7. **Ownership:** A responsible developer or team has been identified.
+4. **Value Alignment:** The task contributes to a defined outcome or sprint goal.  
+5. **Feasibility:** There are no blockers preventing execution.  
+6. **Ownership:** A responsible developer or team has been identified.
 
 ---
 
