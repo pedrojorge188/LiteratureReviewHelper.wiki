@@ -13,6 +13,7 @@ Our team consists of students with **limited availability**, so our Way of Worki
 |------------------|----------------|
 | **Product Owner** | - Works with stakeholders to identify and prioritize work<br>- Helps the team understand stakeholders’ needs<br>- Facilitates effective interaction between the team and stakeholders |
 | **Architecture Owner** | - Guides the team through architecture and design decisions |
+| **Tech Lead** | - Provides technical leadership to the team<br>- Ensures code quality and adherence to best practices |
 | **Team Members** | - Collaborate to produce the solution<br>- Possess one or more specialties (testing, programming, DevOps, etc.) |
 
 **DA reference:**
