@@ -36,43 +36,38 @@ flowchart TD
 **DA reference:**
 > Inception -> Develop Common Vision -> Communicate the Vision, The Kickoff Meeting is the team primary method to communicate the project vision and align all stakeholders at the start of Inception. It provides a transparent, collaborative forum to share objectives, scope, and delivery strategy, ensuring everyone understands how the team intends to proceed. This approach effectively builds a shared understanding, strengthens team cohesion, and publicly signals the official start of the project
 
-## Weekly Meeting
+## Weekly Meetings
 
-The **Weekly Meeting** is used to ensure quick alignment on development progress, identifying blockers,
-and enabling knowledge sharing among team members.
+### 1. Checkpoint Meeting (15 minutes)
 
--   **Maximum duration:** **45 minutes**, to maintain focus, pace, and
-    respect for collective availability.
--   **Frequency:** Weekly, at a fixed pre-agreed time.
--   **Format:** Fast, outcome-oriented, not for long discussions (those
-    are spun off into specific follow-up sessions if needed).
+**Purpose:**\
+A short, focused alignment meeting to ensure clarity on ongoing tasks
+and early detection of blockers.
 
-### Objectives
+**Duration:** 15 minutes\
+**Frequency:** Weekly
 
--   Align weekly progress on development tasks.
--   Identify blockers and support needs between members.
--   Share relevant technical or process learnings (**knowledge
-    sharing**).
--   Agree on improvements to the workflow.
--   Reinforce transparency and delivery cadence.
+**Agenda:**\
+- Quick task status update\
+- Identification of immediate blockers\
+- Alignment on priorities for the week
 
-``` mermaid
-flowchart TD
-    A[Weekly Meeting Start] --> B[Quick Round - Progress Sync]
-    B --> C[Discuss Blockers & Dependencies]
-    C --> D[Identify Improvements / Process Adjustments]
-    D --> E[Knowledge Sharing Highlight]
-    E --> F[Confirm Priorities for Next Week]
-    F --> G[Capture Actions & Responsible Owners]
-    G --> H[Wrap-Up & Time Check]
+------------------------------------------------------------------------
 
-    %% Lean labels
-    A:::step -->|Max 45 min Timebox| B
-    B:::step -->|Each Member Shares Status| C
-    C:::step -->|Expose Constraints Early| D
-    E:::step -->|Continuous Learning| F
-    G:::step -->|Clarity on Next Steps| H[Weekly Sync Complete]
-```
+### 2. Review Meeting (25--35 minutes)
+
+**Purpose:**\
+A review-oriented session focused on progress evaluation, quality
+checks, and identifying improvements.
+
+**Duration:** 25--35 minutes\
+**Frequency:** Weekly
+
+**Agenda:**\
+- Review of completed or near-completed work\
+- Validation of progress against goals\
+- Discussion of risks, challenges, and improvements\
+- Alignment on workflow updates and next steps
 
 **DA reference:**
 > Construction -> Produce a Pontecially Consumable Solution -> Organize the Work, The team chose a Weekly Meeting to plan, coordinate, and guide their work in a lightweight, recurring fashion. During the meeting, team members align on progress, expose blockers, share knowledge, and adjust priorities, which ensures the work is organized effectively for the upcoming week. This approach ensures the team plans small batches of work, coordinates frequently, and adjusts as situations evolve. It provides transparency, enables timely interventions, and helps maintain focus on delivering value while minimizing overhead.
