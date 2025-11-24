@@ -28,12 +28,12 @@ After the solution has passed technical readiness checks and the scheduled relea
 1. Take the solution, previously validated for technical readiness, and make it available to the complete user base
 
 **DA Reference:**
-> Transition -> Release Strategy, By allowing developers to continuously develop not only new features but also addressing issues found during testing we can have developers establish their prefered rythm while also targeting set milestones, such as predefined release dates or major features.
+> Transition -> Release Strategy -> Continuous batches, By allowing developers to continuously develop not only new features but also addressing issues found during testing we can have developers establish their prefered rythm while also targeting set milestones, such as predefined release dates or major features.
 
 2. Announce the release the the stakeholders and general public
 
 **DA Reference:**
-> Transition -> Release Into Production, Since we work closely with stakeholders who closely watch the progress we can simplify the general release into a simple communication
+> Transition -> Release Into Production -> Make solution available & Transition -> Release Into Production -> Communicatie deployment, Since we work closely with stakeholders who closely watch the progress we can simplify the general release into a simple communication
 
 ### Outcomes
 * Released solution
