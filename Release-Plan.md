@@ -46,5 +46,5 @@ Given the project's constraints and the "Single Release" decision, our strategy 
         *   Final documentation (Playbook).
     *   **Process**:
         1.  Code freeze and final regression testing.
-        2.  Creation of a GitHub Release tag (e.g., `v1.0.0`).
+        2.  Creation of a GitHub Release tag.
         3.  Handover meeting with the Client.
