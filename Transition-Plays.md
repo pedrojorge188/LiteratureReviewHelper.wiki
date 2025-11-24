@@ -33,7 +33,7 @@ After the solution has passed technical readiness checks and the scheduled relea
 2. Announce the release the the stakeholders and general public
 
 **DA Reference:**
-> Transition -> Release Into Production -> Make solution available & Transition -> Release Into Production -> Communicatie deployment, Since we work closely with stakeholders who closely watch the progress we can simplify the general release into a simple communication
+> Transition -> Release Into Production -> Make solution available & Transition -> Release Into Production -> Communicate deployment, Since we work closely with stakeholders who closely watch the progress we can simplify the general release into a simple communication
 
 ### Outcomes
 * Released solution
