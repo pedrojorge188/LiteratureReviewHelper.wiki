@@ -34,6 +34,44 @@ Continuously during development and prior to key integration or release mileston
 * Reliable, user-friendly solution with minimal test overhead
 * Team-wide understanding of testing priorities
 
+## Usability Testing: ISO 9241-11 Framework
+This framework outlines the metrics based on the internationally recognized **ISO 9241-11** usability testing standard. This approach focuses on three core components: **Effectiveness**, **Efficiency**, and **Satisfaction**.
+
+### When to Use
+* **After Core Feature Stability:** Conduct usability testing once the functionality being tested is stable and has passed the **API Testing** step (i.e., the function works, now we check *how well* it works for the user).
+* **Prior to Major Milestones:** Execute formal tests before a **key release** (e.g., Alpha, Beta, Production Candidate) or a significant **integration point** to capture feedback when changes can still be made efficiently.
+
+### Steps to Achieve
+1.  **Define Critical Workflows:** Identify the **2-5 most important tasks** a user must complete successfully (e.g., **A core process, a main administrative function, or a key information retrieval task**).
+2.  **Establish Success Criteria:** For each task, define the minimum acceptable metric targets (e.g., TSR > 90%, Average TCT < 60 seconds).
+3.  **Execute Task Scenarios:** Observe or log user interactions as they attempt the tasks, focusing on capturing the data for the three metric categories:
+
+#### I. Effectiveness Metrics (Task-Based)
+| **Metric** | **Measurement/Definition** | **Calculation** |
+| :--- | :--- | :--- |
+| **Task Success Rate (TSR)** | Binary measure (**Pass/Fail**). | $$\frac{\text{Number of successfully completed tasks}}{\text{Number of tasks attempted}} \times 100\%$$ |
+| **Error Rate** | Count the number of incorrect actions a user takes while attempting a task. | (Count-based) |
+
+#### II. Efficiency Metrics (Performance-Based)
+| **Metric** | **Measurement/Definition** | **Calculation** |
+| :--- | :--- | :--- |
+| **Task Completion Time (TCT)** | Time taken by a user to complete a specific task. | $$\text{Average time needed to complete a specific task}$$ |
+| **Clicks to Completion** | The total number of mouse clicks or taps required to complete a task. | (Count-based) |
+
+#### III. Satisfaction Metrics (Survey-Based)
+| **Survey Type** | **Method** | **Value** |
+| :--- | :--- | :--- |
+| **Per-Task** | **Single Ease Question (SEQ)** on a 7-point Likert Scale. | Provides immediate, task-specific qualitative context. |
+| **Overall System** | **System Usability Scale (SUS)** (10 questions). | Provides a single, standardized, quantitative score (0-100) for overall subjective usability. |
+
+4.  **Analyze and Prioritize:** Review the data. Any metric falling below the established success criteria must be addressed and prioritized for improvement in the next development sprint.
+
+### Outcomes
+* **Quantifiable Usability Data:** Moving beyond subjective feedback to measurable data points in **Effectiveness, Efficiency, and Satisfaction**.
+* **Targeted Improvements:** A clear understanding of *where* and *why* users struggle (high error rates, long completion times, low satisfaction).
+* **User-Centric Design:** Reinforces a team culture that prioritizes the user experience alongside technical stability.
+* **Minimal Overhead:** Uses standardized, proven metrics (**SUS, SEQ**) that are easy to calculate and benchmark.
+
 ## Code Integration
 Keep the main branch stable while ensuring quality and traceability by integrating code frequently through disciplined pull requests.
 
