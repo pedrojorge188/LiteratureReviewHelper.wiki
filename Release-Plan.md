@@ -38,15 +38,13 @@ Given the project's constraints and the "Single Release" decision, our strategy 
     *   Code is merged into the `master` branch via Pull Requests.
     *   Successful builds are automatically available via artifacts of github actions
 
-*   **Final Release (Production)**:
+*   **Final Release**:
     *   **Timing**: At the end of the Closure phase (Week 15).
     *   **Deliverables**:
         *   Executable installer for PC installation.
         *   Link to the Test Plan.
-        *   Source code repository (GitHub) with full history.
-        *   Final documentation (Playbook V5, User Manuals).
+        *   Final documentation (Playbook).
     *   **Process**:
         1.  Code freeze and final regression testing.
         2.  Creation of a GitHub Release tag (e.g., `v1.0.0`).
-        3.  Deployment to the production server.
-        4.  Handover meeting with the Client.
+        3.  Handover meeting with the Client.

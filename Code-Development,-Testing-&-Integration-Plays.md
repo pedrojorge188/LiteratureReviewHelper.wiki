@@ -55,7 +55,7 @@ This framework outlines the metrics based on the internationally recognized **IS
 #### II. Efficiency Metrics (Performance-Based)
 | **Metric** | **Measurement/Definition** | **Calculation** |
 | :--- | :--- | :--- |
-| **Task Completion Time (TCT)** | Time taken by a user to complete a specific task. | $$\text{Average time needed to complete a specific task}$$ |
+| **Task Completion Time (TCT)** | Time taken by a user to complete a specific task. | Average time needed to complete a specific task. |
 | **Clicks to Completion** | The total number of mouse clicks or taps required to complete a task. | (Count-based) |
 
 #### III. Satisfaction Metrics (Survey-Based)
