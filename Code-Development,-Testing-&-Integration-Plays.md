@@ -88,6 +88,7 @@ Before merging any new feature or fix.
   * CI pipeline must pass successfully
   * At least one team member who's not the author must review and approve the change
   * An entry is added to the changelog describing the change
+  * Only the person that created the PR can complete it
 3. Keep branches short lived (<1 week) and delete them after merge
 
 ```mermaid
