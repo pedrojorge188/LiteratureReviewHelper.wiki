@@ -20,7 +20,7 @@ flowchart LR
     noteB["Task refined, clear scope, and meets Definition of Ready (DoR)"] --> B
     noteC["Pulled when capacity allows\nRespect WIP limits (2 cards per person unless dependencies justify)"] --> C
     noteD["Peer review, automated validation, and QA verification"] --> D
-    noteE["Approved and merged by reviewer\nBoard updated in real time"] --> E
+    noteE["Approved by reviewer and merged by owner\nBoard updated in real time"] --> E
 ```
 
 ---
@@ -74,7 +74,7 @@ flowchart LR
 
 #### **Done**
 - Represents tasks that have passed review, validation, and merge.  
-- The card is **finalized by the reviewer** (not by the developer).  
+- The card is finalized by the author **after approval by the reviewer**.
 - Reflects **stable, traceable, and deployable work**.
 
 **Exit Criteria (Review → Done):**
@@ -92,7 +92,7 @@ flowchart LR
 | To Do | Ready | Task refined and meets DoR | Product Owner / Team Lead approval |
 | Ready | In Progress | Developer pulls task when capacity allows | Self-assigned; WIP limits respected |
 | In Progress | In Review | Development complete, code pushed | Peer review requested; CI checks run |
-| In Review | Done | Review passed, merge completed | Reviewer validates DoD and merges PR |
+| In Review | Done | Review passed, merge completed | Reviewer validates DoD and approves changes; Author is free to merge PR |
 
 **Golden Rule:**  
 > A task must never move forward unless it **meets all entry criteria** for the next column.  
@@ -153,7 +153,6 @@ The **Definition of Done** guarantees that every completed task represents **a f
 - **Limit WIP:** Too much work in progress slows the flow and hides problems.  
 - **Finish before starting:** Complete current work before starting new tasks.  
 - **Document after completion:** Update task with description and hours before merge.  
-- **Review ownership:** Only reviewers move tasks to “Done”.
 
 ---
 
