@@ -29,3 +29,24 @@ flowchart TD
 - Rolling-wave planning: detailed upcoming activities, high transparency.
 - Iteration length: 2 weeks each with internal release → consistent stakeholder value and feedback.
 - Single Release: Due to the project’s short, predefined timeline
+
+### Release Strategy
+
+Given the project's constraints and the "Single Release" decision, our strategy focuses on continuous integration and internal validation leading up to the final delivery.
+
+*   **Continuous Integration & Deployment (CI/CD)**:
+    *   Code is merged into the `master` branch via Pull Requests.
+    *   Successful builds are automatically available via artifacts of github actions
+
+*   **Final Release (Production)**:
+    *   **Timing**: At the end of the Closure phase (Week 15).
+    *   **Deliverables**:
+        *   Executable installer for PC installation.
+        *   Link to the Test Plan.
+        *   Source code repository (GitHub) with full history.
+        *   Final documentation (Playbook V5, User Manuals).
+    *   **Process**:
+        1.  Code freeze and final regression testing.
+        2.  Creation of a GitHub Release tag (e.g., `v1.0.0`).
+        3.  Deployment to the production server.
+        4.  Handover meeting with the Client.
