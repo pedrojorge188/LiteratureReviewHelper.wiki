@@ -32,6 +32,9 @@ flowchart TD
 
 ### Release Strategy
 
+**DA reference:**
+> Transition -> Deploy the solution -> Release strategy, We follow the "Functionality on Release" method.Given our time and having only a single release it was the approach it seem more suitable for us.
+
 Given the project's constraints and the "Single Release" decision, our strategy focuses on continuous integration and internal validation leading up to the final delivery.
 
 *   **Continuous Integration & Deployment (CI/CD)**:
