@@ -1,6 +1,6 @@
 ## Metrics
 
-The team follows a Lean Kanban–inspired measurement philosophy, emphasizing qualitative feedback, transparency, and continuous flow over heavy or prescriptive metric systems. As the team has matured, it has introduced a small, purposeful set of delivery and quality metrics that support continuous improvement without creating measurement overhead. These metrics focus on **code quality**, **workflow consistency**, and **team collaboration**.
+The team follows a Lean Kanban–inspired measurement philosophy, emphasizing qualitative feedback, transparency, and continuous flow over heavy or prescriptive metric systems. As the team has matured, it has introduced a small, purposeful set of delivery and quality metrics that support continuous improvement without creating measurement overhead. These metrics focus on **code quality**, **workflow consistency**, **team collaboration**, and **a minimal view into effort**.
 
 ---
 
@@ -23,6 +23,9 @@ The team tracks the number of pull requests and ensures that **cross-checking pe
 
 #### **Meetings Compliance**
 Weekly synchronization sessions and milestone reviews help maintain alignment and enable continuous reflection. Compliance with this cadence is monitored to ensure communication remains predictable and effective. The emphasis is on the **value and effectiveness** of these touchpoints, not on attendance for its own sake.
+
+#### **Hours Spent per Task**
+For each completed task, the team records the **actual hours spent**. This is a simple, low-effort log—not an estimation practice—and supports Lean Kanban principles by providing transparency into flow, workload distribution, and emerging patterns. The metric is used only for **reflection and continuous improvement**, not for evaluation or performance comparison.
 
 ---
 
@@ -48,4 +51,4 @@ Aligned with DA guidance, the team emphasizes:
 - **learning over compliance**,  
 - **flow and quality over volume-based tracking**.
 
-This reflects the principle of applying “just enough” measurement to support transparency, reflection, and continuous improvement.
+By keeping measurement “just enough,” the team ensures transparency, reflection, and continuous improvement without introducing unnecessary overhead.
